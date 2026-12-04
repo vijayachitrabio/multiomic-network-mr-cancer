@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companion to the revised manuscript (revision 2)</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --primary-color: #D55E00; /* Vermilion */
+  --secondary-color: #E69F00; /* Orange */
+  --bg-light: #f8f9fa;
+  --text-main: #333333;
+  --text-muted: #666666;
+  --border-radius: 8px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 15px rgba(0, 0, 0, 0.1);
+  --transition: all 0.2s ease-in-out;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--text-main); background: var(--bg-light); font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+button, input, select { font: inherit; }
+a { color: #a84800; text-decoration: underline; text-underline-offset: .15em; }
+a:hover { color: #763400; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid #006784; outline-offset: 3px; }
+.navbar { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 2rem; background: var(--primary-color); padding: 1rem 2rem; color: #fff; box-shadow: 0 2px 4px #0002; position: sticky; inset-block-start: 0; z-index: 3; }
+.navbar-brand { margin: 0; color: inherit; font-size: 1.25rem; font-weight: 600; }
+.nav-links { display: flex; flex-wrap: wrap; gap: .2rem .65rem; }
+.nav-links button { border: 0; border-radius: var(--border-radius); background: transparent; padding: .5rem .85rem; color: inherit; font-weight: 500; text-align: left; }
+.nav-links button:hover { background-color: #ffffff19; }
+.nav-links button[aria-selected="true"] { background-color: #fff; color: #943d00; }
+.nav-links button:focus-visible { outline-color: white; }
+.container { width: 100%; max-width: 1232px; margin: 2rem auto; padding: 0 1rem 1rem; }
+.tab-pane { min-width: 0; }
+.tab-pane.shown { animation: fade-in .25s ease-out; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.card { min-width: 0; background: #fff; border: 1px solid #0000000d; border-radius: var(--border-radius); box-shadow: var(--box-shadow); margin: 0 0 1.5rem; padding: 1.5rem; }
+h1, h2, h3 { line-height: 1.28; }
+h1 { margin: 0 0 .85rem; font-size: clamp(1.48rem, 3.9vw, 2rem); }
+.section-title { margin: 0 0 .45rem; font-size: 1.18rem; font-weight: 700; }
+.card-header { border-bottom: 2px solid var(--bg-light); color: #a84800; font-size: 1.2rem; font-weight: 600; margin: 0 0 1.2rem; padding-bottom: .85rem; }
+.version { margin: 0 0 .25rem; color: #a84800; font-size: .9rem; font-weight: 600; }
+p { margin: 0 0 .85rem; }
+p:last-child { margin-bottom: 0; }
+.alert, .note { border-left: 4px solid var(--primary-color); padding: .75rem 1rem; border-radius: 4px; background: #fff3e9; margin: 0 0 1.4rem; }
+.row, .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.card .row > figure, .card .gallery > figure { min-width: 0; }
+figure { margin: 0; }
+figure a { display: block; border-radius: var(--border-radius); }
+figure img { width: min(100%, 53rem); height: auto; margin: 0 auto; display: block; border-radius: var(--border-radius); box-shadow: 0 2px 4px #0002; cursor: zoom-in; transition: transform .2s, box-shadow .2s; }
+figure a:hover img { transform: scale(1.01); box-shadow: 0 6px 12px #0003; }
+.hero img { width: min(100%, 63rem); max-height: 33rem; object-fit: contain; box-shadow: none; }
+figcaption { margin-top: .75rem; font-size: .9rem; }
+.guide { margin: 0; padding: 0; list-style: none; }
+.guide li + li { margin-top: .6rem; }
+.guide button { border: 0; padding: 0; background: none; color: #a84800; font-weight: 650; text-decoration: underline; display: block; }
+.controls, .hit-controls { display: grid; gap: .8rem; align-items: end; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) auto; margin-bottom: .8rem; }
+.hit-controls { grid-template-columns: minmax(0, 26rem) auto; justify-content: space-between; }
+.controls > a, .hit-controls > a { display: inline-block; padding: .4rem 0; }
+label { min-width: 0; display: grid; gap: .2rem; font-weight: 600; }
+input, select, .pager button { border: 1px solid #aeb2b7; border-radius: 4px; padding: .4rem .55rem; background: #fff; color: inherit; }
+select, input { width: 100%; min-width: 0; }
+.table-panel { margin-bottom: .65rem; max-width: 46rem; }
+.table-notes { font-size: .9rem; }
+.table-scroll { max-width: 100%; min-width: 0; overflow-x: auto; border: 1px solid #dee2e6; border-radius: 4px; }
+table { border-collapse: collapse; min-width: 100%; font-size: .91rem; }
+table th, table td { padding: .55rem .65rem; text-align: left; border-bottom: 1px solid #dee2e6; vertical-align: top; }
+table th { background: var(--bg-light); border-bottom-width: 2px; font-weight: 650; white-space: nowrap; }
+table td { min-width: 4rem; max-width: 20rem; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.tier-table td, .tier-table th { white-space: normal; }
+.tier-table td:first-child { font-weight: 650; }
+#hits td, .discoveries td { white-space: nowrap; }
+tbody tr:nth-child(even) { background: #f9f9f9; }
+tbody tr:last-child td { border-bottom: 0; }
+.pager { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .4rem .8rem; margin-top: .65rem; }
+.pager p { margin: 0; }
+.pager button:not(:disabled):hover { background: #a84800; border-color: #a84800; color: white; }
+.pager button:disabled { opacity: .5; cursor: default; }
+.download-lists { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); }
+.download-lists h3 { margin-top: 0; }
+.download-lists ul { padding-left: 1.15rem; }
+.download-lists li p { margin: .15rem 0 .65rem; font-size: .91rem; }
+footer { margin: .75rem 0 0; font-size: .9rem; }
+#figure-viewer { border: 0; border-radius: 8px; padding: .8rem; max-width: min(95vw, 94rem); width: max-content; max-height: 95vh; background: #161616; color: white; }
+#figure-viewer::backdrop { background: #000d; }
+#figure-viewer img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(95dvh - 5rem); margin: 0 auto; object-fit: contain; }
+.viewer-actions { display: flex; gap: .65rem; align-items: center; justify-content: space-between; margin-bottom: .6rem; }
+.viewer-actions a { color: white; }
+.viewer-actions button { padding: .3rem .6rem; background: #fff; color: #111; border: 1px solid #aaa; border-radius: 4px; }
+@media (max-width: 768px) {
+  .navbar { padding: .65rem 1rem; }
+  .nav-links button { padding: .36rem .5rem; font-size: .91rem; }
+  .container { margin-top: .85rem; }
+  .card { padding: 1rem; margin-bottom: 1rem; }
+  .row, .gallery, .controls, .hit-controls, .download-lists { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .controls > a, .hit-controls > a { padding: 0; }
+}
+</style>
+</head>
+<body>
+<nav class="navbar" aria-label="Companion sections" hidden>
+  <p class="navbar-brand">Multi-Omic Network MR</p>
+  <div class="nav-links" role="tablist" aria-label="Companion sections"><button type="button" role="tab" id="tab-overview" aria-controls="overview" aria-selected="true">Overview</button>
+<button type="button" role="tab" id="tab-data" aria-controls="data" aria-selected="false">Data &amp; Tables</button>
+<button type="button" role="tab" id="tab-results" aria-controls="results" aria-selected="false">Results Explorer</button>
+<button type="button" role="tab" id="tab-single-cell" aria-controls="single-cell" aria-selected="false">Single-Cell</button>
+<button type="button" role="tab" id="tab-mediation" aria-controls="mediation" aria-selected="false">Mediation</button>
+<button type="button" role="tab" id="tab-sensitivity" aria-controls="sensitivity" aria-selected="false">Cross-platform pQTL sensitivity</button></div>
+</nav>
+<main class="container">
+
+<section id="overview" class="tab-pane" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+<div class="card hero"><p class="version">Companion to the revised manuscript (revision 2)</p>
+<h3 class="card-header">Multi-Omic Triangulation Design</h3><figure><a href="r2-corrected/figures/Figure1_study_overview.png"><img src="r2-corrected/figures/Figure1_study_overview.png" loading="lazy" alt="Open full-size Figure 1" class="img-responsive"></a><figcaption>Figure 1. Study overview. Design of the cis-pQTL Mendelian randomization, multi-layer triangulation and exploratory tumour-context annotation framework used in this study. (A) Genetic instruments and analytical pipeline. (B) Exploratory tumour-context and single-cell annotation.</figcaption></figure>
+</div><div class="card"><header>
+<h1>Integrative proteogenomic and metabolomic triangulation prioritizes genetically supported circulating protein pathways in breast cancer susceptibility</h1>
+</header>
+<p class="note"><strong>Correction.</strong> The mapping of the overall and subtype GWAS files was corrected. Affected analyses were rerun with verified files.</p>
+<h2 class="section-title">Study summary</h2>
+<p>We performed proteome-wide two-sample Mendelian randomization using cis-pQTL instruments from the FinnGen R10 Olink panel (N=619; 701 cis-instrumentable proteins) against breast cancer as the primary outcome (N=247,173), with endometrial and ovarian cancer as hormone-related comparators (631, 614 and 582 proteins harmonised, respectively). FDR-significant associations were evaluated using coloc.abf and SuSiE-based colocalization, MAGMA gene-level triangulation, breast cancer subtype analyses, metabolite-cancer colocalization, and two-step protein-metabolite-breast cancer mediation MR across 56 plasma NMR metabolites, with cross-platform pQTL sensitivity analyses in ARIC, INTERVAL and deCODE, and tumour-context annotation from TCGA-BRCA, CPTAC-BRCA, TISCH2 and the Human Protein Atlas.</p>
+<p>Eighteen protein-cancer associations survived FDR correction (17 breast, 1 endometrial, 0 ovarian). TLR1 showed robust colocalization support by both methods, whereas PARK7 and DNPH1 showed strong single-signal colocalization that was sensitive to the shared-variant prior; these three formed the highest-priority breast cancer tier, alongside ABO for endometrial cancer. deCODE estimates were directionally concordant for TLR1, PARK7, MST1 and endometrial ABO. EFNA1 showed SuSiE-only support that was sensitive to linkage-disequilibrium specification and was retained as a provisional secondary candidate, together with MAGMA-supported CASP8, CD160 and SWAP70.</p>
+</div><div class="row"><div class="card"><h3 class="card-header">Evidence tiers</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable R2 evidence tiers"><table class="tier-table" aria-label="R2 evidence tiers"><thead><tr><th scope="col">Evidence tier</th><th scope="col">Definition</th><th scope="col">Candidate proteins</th></tr></thead><tbody><tr><td>T1</td><td>FDR-significant MR with strong colocalization.</td><td>TLR1, PARK7, DNPH1, ABO (endometrial)</td></tr><tr><td>T2a</td><td>Provisional SuSiE support for EFNA1 or Bonferroni-significant MAGMA support for the other candidates.</td><td>EFNA1, CASP8, CD160, SWAP70</td></tr><tr><td>T2b</td><td>FDR-significant MR with partial colocalization support.</td><td>MST1, ADA, LAYN</td></tr><tr><td>T2c</td><td>FDR-significant MR with no significant colocalization.</td><td>ABO, ADAM15, FGL1, PILRA, PILRB, TREML2, SAT2</td></tr></tbody></table></div><p><a href="r2-corrected/tables/S07_master_evidence_tier_summary.tsv" download="">Download the evidence tier summary</a></p></div><div class="card"><h3 class="card-header">How to navigate this page</h3><ul class="guide"><li><button type="button" data-jump="data">Data &amp; Tables</button>Protein MR results and supplementary downloads</li><li><button type="button" data-jump="results">Results Explorer</button>MR screen, colocalization and subtype figures</li><li><button type="button" data-jump="single-cell">Single-Cell</button>Cell-lineage and tumour-context results</li><li><button type="button" data-jump="mediation">Mediation</button>Exploratory indirect effects and metabolite colocalization</li><li><button type="button" data-jump="sensitivity">Cross-platform pQTL sensitivity</button>ARIC, INTERVAL, deCODE and the Fenland TLR1 comparison</li></ul></div></div><div class="card"><h3 class="card-header">Colocalization and directionality</h3><p>TLR1 showed concordant strong colocalization by both methods (coloc.abf PPH4 = 0.974; coloc.susie PPH4 = 0.931). PARK7 (PPH4 = 0.937) and DNPH1 (PPH4 = 0.941) showed strong coloc.abf colocalization, but SuSiE could not be evaluated because no breast cancer credible set was identified at either locus. ABO showed strong coloc.abf colocalization for endometrial cancer (PPH4 = 0.912), whereas for breast cancer coloc.abf assigned high posterior probability to distinct causal variants (PPH3 = 0.946). EFNA1 showed moderate coloc.susie support (PPH4 = 0.746), whereas coloc.abf assigned high posterior probability to distinct causal variants (PPH3 = 0.971); this support was below the strong-colocalization threshold and sensitive to linkage-disequilibrium specification (see Methods).</p>
+<p>Under a lower shared-variant prior (p12 = 1 × 10⁻⁶), TLR1 remained close to the threshold (PPH4 = 0.791), whereas PARK7 and DNPH1 fell to 0.596 and 0.616; under p12 = 1 × 10⁻⁴, all three exceeded 0.99 (Supplementary Table 8).</p>
+<p>Steiger filtering supported the protein-to-cancer direction for all 18 retained associations (Supplementary Table 3, Panels A–B; Supplementary Figure 3). For breast cancer, the liability-scale sensitivity analysis supported the forward direction for all 23 evaluated instruments at each of the five prevalence values (Supplementary Table 3, Panel C).</p>
+</div><div class="card"><h3 class="card-header">Cancer GWAS</h3><p>Three hormone-related female cancer GWAS were analysed. Breast cancer was the primary outcome, using the Breast Cancer Association Consortium (BCAC) GWAS (GCST010098; 133,384 cases and 113,789 controls; total N = 247,173) [25]. Luminal A-like (GCST90454345; approximately 57,400 cases) and triple-negative breast cancer (GCST90454344; approximately 14,900 cases), which share 91,477 controls, were analysed as breast cancer subtype outcomes. Endometrial cancer was a secondary comparator outcome using the Endometrial Cancer Association Consortium GWAS (GCST006464; 12,906 cases and 108,979 controls; total N = 121,885) [26]. Ovarian cancer was included as an exploratory comparator outcome using the Ovarian Cancer Association Consortium GWAS of non-mucinous epithelial ovarian cancer (GCST90016665; 23,564 cases and 40,138 controls; total N = 63,702) [27].</p>
+<p>ABO was the only endometrial cancer association, and was also associated with breast cancer.</p>
+</div></section>
+<section id="data" class="tab-pane" role="tabpanel" aria-labelledby="tab-data" tabindex="0">
+<div class="alert"><h2 class="section-title">Data &amp; Tables</h2><p>Browse the primary breast cancer findings or choose a supplementary table. Downloads preserve the full tables, including all panels and notes.</p>
+</div><div class="card" id="hits"><h3 class="card-header">18 FDR-significant protein–cancer associations</h3><div class="hit-controls"><label>Find an association<input type="search" id="hit-search" placeholder="Search proteins or cancer outcomes"></label><a href="r2-corrected/tables/S02_complete_results_for_the_18_fdr_significant_protein_cancer_associations_and_breast.tsv" download="">Download Supplementary Table 2</a></div><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable FDR significant protein-cancer associations"><table class="data-table" aria-label="FDR significant protein-cancer associations"><thead><tr><th scope="col">Protein</th><th scope="col">Cancer</th><th scope="col">SNPs</th><th scope="col">OR</th><th scope="col">95% CI</th><th scope="col">P</th><th scope="col">FDR q</th></tr></thead><tbody><tr><td>TLR1</td><td>Breast</td><td>1</td><td>1.0749</td><td>1.0531–1.0971</td><td>5.12e-12</td><td>3.23e-09</td></tr><tr><td>PARK7</td><td>Breast</td><td>1</td><td>0.9191</td><td>0.8877–0.9516</td><td>1.94e-06</td><td>0.000245</td></tr><tr><td>DNPH1</td><td>Breast</td><td>1</td><td>1.0625</td><td>1.0337–1.0921</td><td>1.51e-05</td><td>0.00119</td></tr><tr><td>ABO</td><td>Endometrial</td><td>2</td><td>1.0486</td><td>1.0276–1.07</td><td>4.38e-06</td><td>0.00269</td></tr><tr><td>EFNA1</td><td>Breast</td><td>1</td><td>0.9104</td><td>0.8802–0.9415</td><td>4.39e-08</td><td>1.38e-05</td></tr><tr><td>CASP8</td><td>Breast</td><td>1</td><td>0.9244</td><td>0.8973–0.9523</td><td>2.22e-07</td><td>3.5e-05</td></tr><tr><td>CD160</td><td>Breast</td><td>1</td><td>0.9347</td><td>0.9059–0.9645</td><td>2.4e-05</td><td>0.00152</td></tr><tr><td>SWAP70</td><td>Breast</td><td>1</td><td>0.9353</td><td>0.9038–0.968</td><td>0.000136</td><td>0.00663</td></tr><tr><td>MST1</td><td>Breast</td><td>1</td><td>1.0256</td><td>1.0122–1.0391</td><td>0.00017</td><td>0.00766</td></tr><tr><td>ADA</td><td>Breast</td><td>2</td><td>1.0444</td><td>1.0252–1.0641</td><td>4.77e-06</td><td>0.000502</td></tr><tr><td>LAYN</td><td>Breast</td><td>1</td><td>1.0667</td><td>1.0352–1.099</td><td>2.32e-05</td><td>0.00152</td></tr><tr><td>ABO</td><td>Breast</td><td>1</td><td>1.0363</td><td>1.0226–1.0502</td><td>1.57e-07</td><td>3.31e-05</td></tr><tr><td>ADAM15</td><td>Breast</td><td>2</td><td>0.9674</td><td>0.9531–0.982</td><td>1.38e-05</td><td>0.00119</td></tr><tr><td>FGL1</td><td>Breast</td><td>3</td><td>0.9721</td><td>0.9585–0.9858</td><td>7.79e-05</td><td>0.00447</td></tr><tr><td>PILRA</td><td>Breast</td><td>2</td><td>1.018</td><td>1.008–1.028</td><td>0.000383</td><td>0.0161</td></tr><tr><td>PILRB</td><td>Breast</td><td>2</td><td>1.016</td><td>1.0077–1.0243</td><td>0.000137</td><td>0.00663</td></tr><tr><td>TREML2</td><td>Breast</td><td>1</td><td>1.043</td><td>1.018–1.0687</td><td>0.000661</td><td>0.0261</td></tr><tr><td>SAT2</td><td>Breast</td><td>1</td><td>0.9514</td><td>0.9236–0.98</td><td>0.000985</td><td>0.0366</td></tr></tbody></table></div><div class="pager" id="hit-pager" hidden><p id="hit-status" role="status"></p><div><button id="hit-previous" type="button">Previous</button> <button id="hit-next" type="button">Next</button></div></div></div><div class="card"><h3 class="card-header">All cis-instrumentable proteins screened</h3><div id="table-controls" hidden>
+<div class="controls">
+<label>Results table<select id="dataset">
+<option value="r2-corrected/tables/S01_full_proteome_wide_mr_screen_across_cancer_outcomes_for_the_cis_instrumentable_pro.tsv" data-discoveries>Primary breast cancer hits (17)</option>
+<option value="r2-corrected/tables/S01_full_proteome_wide_mr_screen_across_cancer_outcomes_for_the_cis_instrumentable_pro.tsv" selected>Supplementary Table 1 · Full proteome-wide MR screen across cancer outcomes for the cis-instrumentable proteome</option>
+<option value="r2-corrected/tables/S02_complete_results_for_the_18_fdr_significant_protein_cancer_associations_and_breast.tsv">Supplementary Table 2 · Complete results for the 18 FDR-significant protein-cancer associations and breast-only FDR sensitivity analysis</option>
+<option value="r2-corrected/tables/S03_steiger_filtering_results.tsv">Supplementary Table 3 · Steiger filtering results</option>
+<option value="r2-corrected/tables/S04_luminal_a_like_and_triple_negative_breast_cancer_subtype_analyses_including_explor.tsv">Supplementary Table 4 · Luminal A-like and triple-negative breast cancer subtype analyses, including exploratory heterogeneity testing under the independence approximation</option>
+<option value="r2-corrected/tables/S05_metabolite_cancer_colocalization_results.tsv">Supplementary Table 5 · Metabolite-cancer colocalization results</option>
+<option value="r2-corrected/tables/S06_magma_mr_overlap_and_gene_level_triangulation_results.tsv">Supplementary Table 6 · MAGMA-MR overlap and gene-level triangulation results</option>
+<option value="r2-corrected/tables/S07_master_evidence_tier_summary.tsv">Supplementary Table 7 · Master evidence tier summary</option>
+<option value="r2-corrected/tables/S08_protein_cancer_colocalization_results_from_coloc_abf_and_coloc_susie.tsv">Supplementary Table 8 · Protein-cancer colocalization results from coloc.abf and coloc.susie</option>
+<option value="r2-corrected/tables/S09_two_step_mediation_mr_three_leg_pairwise_colocalization_and_rs1260326_exclusion_se.tsv">Supplementary Table 9 · Two-step mediation MR, three-leg pairwise colocalization and rs1260326-exclusion sensitivity analyses</option>
+<option value="r2-corrected/tables/S10_integrated_tumour_context_annotation_summary.tsv">Supplementary Table 10 · Integrated tumour-context annotation summary</option>
+<option value="r2-corrected/tables/S11_exploratory_bidirectional_mr_results_breast_cancer_liability_to_circulating_protei.tsv">Supplementary Table 11 · Exploratory bidirectional MR results (breast cancer liability to circulating protein) for the 17 breast cancer MR-prioritized proteins, using exact GRCh38 position matching</option>
+<option value="r2-corrected/tables/S12_mvmr_feasibility_assessment_for_the_six_nominal_protein_metabolite_paths.tsv">Supplementary Table 12 · MVMR feasibility assessment for the six nominal protein-metabolite paths</option>
+<option value="r2-corrected/tables/S13_cross_platform_pqtl_sensitivity_analysis_aric_somascan_and_opengwas_interval_somas.tsv">Supplementary Table 13 · Cross-platform pQTL sensitivity analysis: ARIC SomaScan and INTERVAL SomaScan</option>
+<option value="r2-corrected/tables/S14_systematic_external_pqtl_sensitivity_framework.tsv">Supplementary Table 14 · Systematic external pQTL sensitivity framework</option>
+<option value="r2-corrected/tables/S15_aric_cis_pqtl_coverage_and_protein_cancer_mr_results.tsv">Supplementary Table 15 · ARIC cis-pQTL coverage and protein-cancer MR results</option>
+<option value="r2-corrected/tables/S16_decode_batch_mr_results.tsv">Supplementary Table 16 · deCODE batch MR results</option>
+<option value="r2-corrected/tables/S17_mr_raps_sensitivity_analysis.tsv">Supplementary Table 17 · MR-RAPS sensitivity analysis</option>
+<option value="r2-corrected/tables/S18_decode_cross_platform_pqtl_sensitivity_summary.tsv">Supplementary Table 18 · deCODE cross-platform pQTL sensitivity summary</option>
+<option value="r2-corrected/tables/S19_drug_target_and_translational_tractability_annotation_of_prioritized_circulating_p.tsv">Supplementary Table 19 · Drug-target and translational tractability annotation of prioritized circulating protein candidates</option>
+<option value="r2-corrected/tables/S20_condensed_druggability_summary_for_the_prioritized_circulating_protein_candidates.tsv">Supplementary Table 20 · Condensed druggability summary for the prioritized circulating protein candidates</option>
+<option value="r2-corrected/tables/S21_database_and_literature_sources_underpinning_the_druggability_and_tractability_ann.tsv">Supplementary Table 21 · Database and literature sources underpinning the druggability and tractability annotation</option>
+<option value="r2-corrected/tables/S22_platform_variant_sensitivity_protein_altering_variant_screen_of_the_prioritized_ci.tsv">Supplementary Table 22 · Platform variant sensitivity: protein-altering variant screen of the prioritized cis-pQTL instruments</option>
+<option value="r2-corrected/tables/S23_gtex_breast_mammary_tissue_cis_eqtl_status_of_the_cis_pqtl_instruments_for_the_18.tsv">Supplementary Table 23 · GTEx Breast_Mammary_Tissue cis-eQTL status of the cis-pQTL instruments for the 18 associations</option>
+<option value="r2-corrected/tables/S24_palindromic_variant_sensitivity_analysis_for_protein_cancer_colocalization_coloc_a.tsv">Supplementary Table 24 · Palindromic-variant sensitivity analysis for protein-cancer colocalization (coloc.abf, all 17 breast cancer loci)</option>
+<option value="r2-corrected/tables/S25_linkage_disequilibrium_stability_of_susie_colocalization_at_the_two_loci_with_colo.tsv">Supplementary Table 25 · Linkage-disequilibrium stability of SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1)</option>
+<option value="r2-corrected/tables/S26_susie_colocalization_at_the_two_loci_with_coloc_susie_support_tlr1_efna1_with_link.tsv">Supplementary Table 26 · SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1) with linkage disequilibrium estimated from the Finnish subset of the 1000 Genomes reference panel, compared with size-matched random draws of non-Finnish European individuals</option>
+<option value="r2-corrected/tables/gprofiler_r1_settings_corrected.tsv">g:Profiler enrichment · 701 cis-instrumentable proteins as background</option>
+<option value="r2-corrected/tables/gprofiler_background_sensitivity.tsv">g:Profiler enrichment · comparison of the two backgrounds</option>
+</select></label>
+<label>Find in table<input id="table-search" type="search" placeholder="Search rows"></label>
+<a id="download-table" href="r2-corrected/tables/S01_full_proteome_wide_mr_screen_across_cancer_outcomes_for_the_cis_instrumentable_pro.tsv" download>Download source TSV</a>
+</div>
+<label class="table-panel" id="table-panel-control" hidden>Panel<select id="table-panel"></select></label>
+  <div class="table-scroll" role="region" aria-label="Scrollable results table" tabindex="0">
+    <table aria-label="Selected results table"><thead id="table-head"></thead><tbody id="table-body"></tbody></table>
+  </div>
+  <div class="pager">
+    <p id="table-status" role="status" aria-live="polite"></p>
+    <div><button id="previous-page" type="button">Previous</button> <button id="next-page" type="button">Next</button></div>
+  </div>
+<p id="table-notes" class="table-notes" hidden></p>
+</div>
+
+</div><div class="card"><h3 class="card-header">Supplementary downloads</h3><div class="download-lists">
+<section><h3>Supplementary tables</h3><ul>
+<li><a href="r2-corrected/tables/S01_full_proteome_wide_mr_screen_across_cancer_outcomes_for_the_cis_instrumentable_pro.tsv" download>Supplementary Table 1 · Full proteome-wide MR screen across cancer outcomes for the cis-instrumentable proteome</a><p>Complete two-sample MR results for every cis-instrumentable protein against breast, endometrial and ovarian cancer. 701 proteins met cis-instrument criteria; 631, 614 and 582 were harmonised and tested against breast, endometrial and ovarian cancer.</p></li>
+<li><a href="r2-corrected/tables/S02_complete_results_for_the_18_fdr_significant_protein_cancer_associations_and_breast.tsv" download>Supplementary Table 2 · Complete results for the 18 FDR-significant protein-cancer associations and breast-only FDR sensitivity analysis</a><p>Full statistics for the 18 associations surviving 5% FDR (17 breast, 1 endometrial), plus a sensitivity analysis comparing FDR within breast cancer with FDR pooled across the three cancer outcomes.</p></li>
+<li><a href="r2-corrected/tables/S03_steiger_filtering_results.tsv" download>Supplementary Table 3 · Steiger filtering results</a><p>Steiger directionality testing comparing variance explained in protein abundance versus cancer liability at each instrument SNP, with a liability-scale analysis across five population prevalences.</p></li>
+<li><a href="r2-corrected/tables/S04_luminal_a_like_and_triple_negative_breast_cancer_subtype_analyses_including_explor.tsv" download>Supplementary Table 4 · Luminal A-like and triple-negative breast cancer subtype analyses, including exploratory heterogeneity testing under the independence approximation</a><p>Subtype-stratified MR estimates for the 17 breast cancer associations with luminal A-like versus triple-negative effect-size heterogeneity testing and Benjamini-Hochberg correction. The test assumes independence between the two subtype estimates; the subtype GWAS share controls, so it is exploratory.</p></li>
+<li><a href="r2-corrected/tables/S05_metabolite_cancer_colocalization_results.tsv" download>Supplementary Table 5 · Metabolite-cancer colocalization results</a><p>Locus-by-locus colocalization between the nine FDR-significant plasma NMR metabolites and breast cancer across 29,475 genomic windows (28,746 evaluable); 19 distinct regions (windows merged within 1 Mb) contained at least one window with PPH4 &gt;= 0.80.</p></li>
+<li><a href="r2-corrected/tables/S06_magma_mr_overlap_and_gene_level_triangulation_results.tsv" download>Supplementary Table 6 · MAGMA-MR overlap and gene-level triangulation results</a><p>MAGMA v1.10 gene-based association statistics for the MR-prioritized proteins in breast and endometrial cancer, with Bonferroni significance flags (breast: p &lt; 2.70e-06 for 18,511 genes, 331 significant; endometrial: p &lt; 2.71e-06 for 18,449 genes, 10 significant).</p></li>
+<li><a href="r2-corrected/tables/S07_master_evidence_tier_summary.tsv" download>Supplementary Table 7 · Master evidence tier summary</a><p>Integrated tier assignment combining MR estimates, colocalization, MAGMA support, mediation status, subtype pattern and Steiger directionality.</p></li>
+<li><a href="r2-corrected/tables/S08_protein_cancer_colocalization_results_from_coloc_abf_and_coloc_susie.tsv" download>Supplementary Table 8 · Protein-cancer colocalization results from coloc.abf and coloc.susie</a><p>Regional colocalization for all 18 FDR-significant associations, reporting ABF posterior probabilities, SuSiE credible-set results, combined verdict and tier impact, with coloc.abf sensitivity to the shared-variant prior.</p></li>
+<li><a href="r2-corrected/tables/S09_two_step_mediation_mr_three_leg_pairwise_colocalization_and_rs1260326_exclusion_se.tsv" download>Supplementary Table 9 · Two-step mediation MR, three-leg pairwise colocalization and rs1260326-exclusion sensitivity analyses</a><p>Protein-metabolite-breast cancer mediation estimates by product-of-coefficients with delta-method standard errors and Benjamini-Hochberg correction across 25 triplets, step-2 estimator sensitivity, available colocalization legs, and GCKR lead-variant exclusion sensitivity.</p></li>
+<li><a href="r2-corrected/tables/S10_integrated_tumour_context_annotation_summary.tsv" download>Supplementary Table 10 · Integrated tumour-context annotation summary</a><p>Tumour-context annotation for the five proteins selected for tumour-context annotation (TLR1, PARK7, DNPH1, MST1, EFNA1) from TCGA-BRCA, CPTAC-BRCA and TISCH2 single-cell data.</p></li>
+<li><a href="r2-corrected/tables/S11_exploratory_bidirectional_mr_results_breast_cancer_liability_to_circulating_protei.tsv" download>Supplementary Table 11 · Exploratory bidirectional MR results (breast cancer liability to circulating protein) for the 17 breast cancer MR-prioritized proteins, using exact GRCh38 position matching</a><p>Reverse-direction MR for all 17 breast cancer MR-prioritized proteins with exact GRCh38 position matching; 5 estimable, 12 without a genome-wide significant breast cancer variant in the cis window. Panel A reports coefficients, SE and 95% confidence limits on the continuous protein scale.</p></li>
+<li><a href="r2-corrected/tables/S12_mvmr_feasibility_assessment_for_the_six_nominal_protein_metabolite_paths.tsv" download>Supplementary Table 12 · MVMR feasibility assessment for the six nominal protein-metabolite paths</a><p>Count of SNPs simultaneously genome-wide significant in the protein pQTL and metabolite GWAS for each mediation path.</p></li>
+<li><a href="r2-corrected/tables/S13_cross_platform_pqtl_sensitivity_analysis_aric_somascan_and_opengwas_interval_somas.tsv" download>Supplementary Table 13 · Cross-platform pQTL sensitivity analysis: ARIC SomaScan and INTERVAL SomaScan</a><p>Cross-platform pQTL sensitivity statistics for the 18 associations in ARIC SomaScan and INTERVAL SomaScan, with direction concordance and coverage status. These analyses reuse the same cancer outcome GWAS and are therefore not independent replication.</p></li>
+<li><a href="r2-corrected/tables/S14_systematic_external_pqtl_sensitivity_framework.tsv" download>Supplementary Table 14 · Systematic external pQTL sensitivity framework</a><p>Common reporting framework across external proteomic platforms: discovery direction, platform coverage, external odds ratio, external p-value, direction concordance and heterogeneity where estimates are scale-comparable.</p></li>
+<li><a href="r2-corrected/tables/S15_aric_cis_pqtl_coverage_and_protein_cancer_mr_results.tsv" download>Supplementary Table 15 · ARIC cis-pQTL coverage and protein-cancer MR results</a><p>Per-protein ARIC cis-pQTL instrument availability (distinguishing absent instruments from non-supportive results) and the corresponding MR estimates.</p></li>
+<li><a href="r2-corrected/tables/S16_decode_batch_mr_results.tsv" download>Supplementary Table 16 · deCODE batch MR results</a><p>MR sensitivity analyses using available deCODE proteomic instruments for the breast cancer associations, and separately for ABO against endometrial cancer.</p></li>
+<li><a href="r2-corrected/tables/S17_mr_raps_sensitivity_analysis.tsv" download>Supplementary Table 17 · MR-RAPS sensitivity analysis</a><p>MR-RAPS robust-estimator sensitivity analysis for the FDR-significant associations with two or more instruments.</p></li>
+<li><a href="r2-corrected/tables/S18_decode_cross_platform_pqtl_sensitivity_summary.tsv" download>Supplementary Table 18 · deCODE cross-platform pQTL sensitivity summary</a><p>Consolidated deCODE cross-platform pQTL sensitivity summary with direction concordance and scale-sensitivity caveats across assay platforms.</p></li>
+<li><a href="r2-corrected/tables/S19_drug_target_and_translational_tractability_annotation_of_prioritized_circulating_p.tsv" download>Supplementary Table 19 · Drug-target and translational tractability annotation of prioritized circulating protein candidates</a><p>Per-protein tractability annotation from Open Targets, DrugBank (via reviewed UniProt cross-references), ChEMBL and DepMap with evidence tier, colocalization verdict, MAGMA status, existing compounds and key cautions.</p></li>
+<li><a href="r2-corrected/tables/S20_condensed_druggability_summary_for_the_prioritized_circulating_protein_candidates.tsv" download>Supplementary Table 20 · Condensed druggability summary for the prioritized circulating protein candidates</a><p>One-line-per-protein summary of MR direction, evidence tier, MAGMA status, druggability category, best available evidence and principal caution.</p></li>
+<li><a href="r2-corrected/tables/S21_database_and_literature_sources_underpinning_the_druggability_and_tractability_ann.tsv" download>Supplementary Table 21 · Database and literature sources underpinning the druggability and tractability annotation</a><p>Source list mapping each annotated protein to the Open Targets, UniProt, ChEMBL, DrugBank and literature records used, with the reason for inclusion.</p></li>
+<li><a href="r2-corrected/tables/S22_platform_variant_sensitivity_protein_altering_variant_screen_of_the_prioritized_ci.tsv" download>Supplementary Table 22 · Platform variant sensitivity: protein-altering variant screen of the prioritized cis-pQTL instruments</a><p>Variant-consequence annotation (Ensembl VEP, GRCh38) of each prioritized cis-pQTL instrument and of every 1000 Genomes EUR LD proxy at r2 &gt;= 0.10, summarised at r2 &gt;= 0.10, 0.50 and 0.80, to test whether any instrument tags a protein-altering variant capable of producing an assay-binding artefact.</p></li>
+<li><a href="r2-corrected/tables/S23_gtex_breast_mammary_tissue_cis_eqtl_status_of_the_cis_pqtl_instruments_for_the_18.tsv" download>Supplementary Table 23 · GTEx Breast_Mammary_Tissue cis-eQTL status of the cis-pQTL instruments for the 18 associations</a><p>Whether each plasma cis-pQTL instrument is also a local cis-eQTL in GTEx v8 breast mammary tissue, and for which genes.</p></li>
+<li><a href="r2-corrected/tables/S24_palindromic_variant_sensitivity_analysis_for_protein_cancer_colocalization_coloc_a.tsv" download>Supplementary Table 24 · Palindromic-variant sensitivity analysis for protein-cancer colocalization (coloc.abf, all 17 breast cancer loci)</a><p>coloc.abf sensitivity to exclusion of palindromic (A/T, C/G) variants, run in both configurations from identical inputs. The coloc.susie palindromic/LD sensitivity is in Supplementary Table 25.</p></li>
+<li><a href="r2-corrected/tables/S25_linkage_disequilibrium_stability_of_susie_colocalization_at_the_two_loci_with_colo.tsv" download>Supplementary Table 25 · Linkage-disequilibrium stability of SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1)</a><p>Exact reproduction of the primary coloc.susie analysis for TLR1 and EFNA1, a stability sweep over linkage-disequilibrium specifications including unrelated European-ancestry founders, and refits with UK Biobank LD.</p></li>
+<li><a href="r2-corrected/tables/S26_susie_colocalization_at_the_two_loci_with_coloc_susie_support_tlr1_efna1_with_link.tsv" download>Supplementary Table 26 · SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1) with linkage disequilibrium estimated from the Finnish subset of the 1000 Genomes reference panel, compared with size-matched random draws of non-Finnish European individuals</a><p>SuSiE colocalization for TLR1 and EFNA1 with LD estimated from the 99 Finnish individuals in the 1000 Genomes panel, with three random draws of 99 non-Finnish European individuals.</p></li>
+</ul></section>
+<section><h3>Pathway enrichment</h3>
+<p>With the 631 proteins tested against breast cancer as background, 26 terms remained significant, including both Toll-like receptor cascades, whereas the KEGG herpes simplex virus 1 terms did not.</p>
+<ul>
+<li><a href="r2-corrected/tables/gprofiler_r1_settings_corrected.tsv" download>g:Profiler enrichment · 701 cis-instrumentable proteins as background</a></li>
+<li><a href="r2-corrected/tables/gprofiler_background_sensitivity.tsv" download>g:Profiler enrichment · comparison of the two backgrounds</a></li>
+</ul></section></div></div></section>
+<section id="results" class="tab-pane" role="tabpanel" aria-labelledby="tab-results" tabindex="0">
+<div class="alert"><h2 class="section-title">Results Explorer</h2><p>Explore the proteome-wide screen and its colocalization, subtype and supplementary figures.</p></div><div class="row"><div class="card"><h3 class="card-header">Volcano plot</h3><figure><a href="r2-corrected/figures/SupplementaryFigure1.png"><img src="r2-corrected/figures/SupplementaryFigure1.png" loading="lazy" alt="Open full-size Supplementary Figure 1" class="img-responsive"></a><figcaption>Supplementary Figure 1. Volcano plot of the proteome-wide MR screen for breast cancer.</figcaption></figure>
+</div><div class="card"><h3 class="card-header">Forest plot</h3><figure><a href="r2-corrected/figures/Figure2_proteome_wide_MR_forest.png"><img src="r2-corrected/figures/Figure2_proteome_wide_MR_forest.png" loading="lazy" alt="Open full-size Figure 2" class="img-responsive"></a><figcaption>Figure 2. Proteome-wide Mendelian randomization screen of hormone-related cancers. Forest plot of the 18 protein-cancer associations passing FDR correction. Points show odds ratios per standard deviation increase in genetically proxied circulating protein level; horizontal bars show 95% confidence intervals.</figcaption></figure>
+</div></div><div class="row"><div class="card"><h3 class="card-header">Colocalization evidence</h3><figure><a href="r2-corrected/figures/Figure4_coloc_abf_vs_susie.png"><img src="r2-corrected/figures/Figure4_coloc_abf_vs_susie.png" loading="lazy" alt="Open full-size Figure 4" class="img-responsive"></a><figcaption>Figure 4. Protein colocalization: coloc.abf versus coloc.susie. PPH4 values are shown for ten priority proteins selected to illustrate the range of colocalization patterns (TLR1, PARK7, DNPH1, EFNA1, CASP8, CD160, SWAP70, MST1, ADA, LAYN); complete results for all 18 FDR-significant protein-cancer associations are provided in Supplementary Table 8. Where SuSiE identified no breast cancer credible set (PARK7, DNPH1, CD160, SWAP70, ADA and LAYN), the comparison was unevaluable and is displayed at zero for illustration. Triangles indicate EFNA1, where SuSiE gave moderate shared-signal support not supported by the single-signal coloc.abf model; that support is sensitive to linkage-disequilibrium specification (Supplementary Table 25).</figcaption></figure>
+</div><div class="card"><h3 class="card-header">Breast cancer subtypes</h3><figure><a href="r2-corrected/figures/Figure3_subtype_forest.png"><img src="r2-corrected/figures/Figure3_subtype_forest.png" loading="lazy" alt="Open full-size Figure 3" class="img-responsive"></a><figcaption>Figure 3. Breast cancer associations by subtype. Forest plot comparing overall breast cancer MR estimates with exploratory luminal A-like and triple-negative subtype estimates for the 17 breast cancer protein associations.</figcaption></figure>
+</div></div><div class="card"><h3 class="card-header">Study design, mediation and cross-platform figures</h3><div class="row"><figure><a href="r2-corrected/figures/Figure1_study_overview.png"><img src="r2-corrected/figures/Figure1_study_overview.png" loading="lazy" alt="Open full-size Figure 1" class="img-responsive"></a><figcaption>Figure 1. Study overview. Design of the cis-pQTL Mendelian randomization, multi-layer triangulation and exploratory tumour-context annotation framework used in this study. (A) Genetic instruments and analytical pipeline. (B) Exploratory tumour-context and single-cell annotation.</figcaption></figure>
+<figure><a href="r2-corrected/figures/Figure5_mediation_paths.png"><img src="r2-corrected/figures/Figure5_mediation_paths.png" loading="lazy" alt="Open full-size Figure 5" class="img-responsive"></a><figcaption>Figure 5. Protein-metabolite-breast cancer mediation paths. Bars show indirect-effect estimates from two-step mediation MR using the product-of-coefficients method with a weighted-median step-2 estimator, matching Table 2, with 95% confidence intervals. Labels give the indirect-effect p-value and Benjamini-Hochberg q-value.</figcaption></figure>
+<figure><a href="r2-corrected/figures/Figure6_ARIC_cross_platform_sensitivity.png"><img src="r2-corrected/figures/Figure6_ARIC_cross_platform_sensitivity.png" loading="lazy" alt="Open full-size Figure 6" class="img-responsive"></a><figcaption>Figure 6. Cross-platform pQTL sensitivity analysis of MR-prioritized protein associations in ARIC SomaScan. Discovery estimates from FinnGen Olink are compared with ARIC SomaScan estimates for the eight breast cancer proteins with available cis-pQTL instruments and for ABO against endometrial cancer. Five breast cancer proteins and endometrial ABO were directionally concordant, and PILRA, SWAP70 and TREML2 were discordant; all discovery instruments are cis-pQTLs with F &gt; 30.</figcaption></figure>
+<figure><a href="r2-corrected/figures/Figure7_deCODE_sensitivity.png"><img src="r2-corrected/figures/Figure7_deCODE_sensitivity.png" loading="lazy" alt="Open full-size Figure 7" class="img-responsive"></a><figcaption>Figure 7. deCODE cross-platform pQTL sensitivity analysis. Horizontal bars show −log₁₀(P) for the deCODE MR estimates. The dashed line marks P = 0.05. Colours and symbols show direction concordance with the FinnGen discovery estimates, nominal significance and whether an association was evaluable. Odds ratios are omitted because protein measurement scales differ by assay.</figcaption></figure>
+</div></div><div class="card"><h3 class="card-header">Supplementary figures</h3><div class="row"><figure><a href="r2-corrected/figures/SupplementaryFigure2.png"><img src="r2-corrected/figures/SupplementaryFigure2.png" loading="lazy" alt="Open full-size Supplementary Figure 2" class="img-responsive"></a><figcaption>Supplementary Figure 2. Per-SNP Wald ratio estimates for multi-instrument proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure3.png"><img src="r2-corrected/figures/SupplementaryFigure3.png" loading="lazy" alt="Open full-size Supplementary Figure 3" class="img-responsive"></a><figcaption>Supplementary Figure 3. Steiger variance-explained comparison for protein and cancer liability.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure4.png"><img src="r2-corrected/figures/SupplementaryFigure4.png" loading="lazy" alt="Open full-size Supplementary Figure 4" class="img-responsive"></a><figcaption>Supplementary Figure 4. Nominal subtype association patterns among MR-prioritized proteins. Categories reflect nominal per-subtype significance only; exploratory luminal A-like versus triple-negative heterogeneity under the independence approximation is FDR-supported for two of the 17 proteins (CASP8 and ADAM15) and these labels are not evidence of subtype specificity.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure5.png"><img src="r2-corrected/figures/SupplementaryFigure5.png" loading="lazy" alt="Open full-size Supplementary Figure 5" class="img-responsive"></a><figcaption>Supplementary Figure 5. g:Profiler pathway enrichment of the 17 MR-prioritized proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure6.png"><img src="r2-corrected/figures/SupplementaryFigure6.png" loading="lazy" alt="Open full-size Supplementary Figure 6" class="img-responsive"></a><figcaption>Supplementary Figure 6. Metabolite-cancer colocalization across genomic windows.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure7.png"><img src="r2-corrected/figures/SupplementaryFigure7.png" loading="lazy" alt="Open full-size Supplementary Figure 7" class="img-responsive"></a><figcaption>Supplementary Figure 7. MAGMA gene-level results for the MR-prioritized proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure8.png"><img src="r2-corrected/figures/SupplementaryFigure8.png" loading="lazy" alt="Open full-size Supplementary Figure 8" class="img-responsive"></a><figcaption>Supplementary Figure 8. INTERVAL SomaScan cross-platform pQTL sensitivity analysis. The OpenGWAS label in the figure refers to the INTERVAL comparison.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure9.png"><img src="r2-corrected/figures/SupplementaryFigure9.png" loading="lazy" alt="Open full-size Supplementary Figure 9" class="img-responsive"></a><figcaption>Supplementary Figure 9. TCGA-BRCA immune-signature correlations for prioritized proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure10.png"><img src="r2-corrected/figures/SupplementaryFigure10.png" loading="lazy" alt="Open full-size Supplementary Figure 10" class="img-responsive"></a><figcaption>Supplementary Figure 10. CPTAC-BRCA protein-immune correlations for prioritized proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure11.png"><img src="r2-corrected/figures/SupplementaryFigure11.png" loading="lazy" alt="Open full-size Supplementary Figure 11" class="img-responsive"></a><figcaption>Supplementary Figure 11. TISCH2 single-cell major-lineage expression heatmap.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure12.png"><img src="r2-corrected/figures/SupplementaryFigure12.png" loading="lazy" alt="Open full-size Supplementary Figure 12" class="img-responsive"></a><figcaption>Supplementary Figure 12. TISCH2 single-cell minor-lineage expression heatmap.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure13.png"><img src="r2-corrected/figures/SupplementaryFigure13.png" loading="lazy" alt="Open full-size Supplementary Figure 13" class="img-responsive"></a><figcaption>Supplementary Figure 13. Integrated evidence map across MR, colocalization, MAGMA and cross-platform sensitivity layers. The OpenGWAS label refers to INTERVAL SomaScan.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure14.png"><img src="r2-corrected/figures/SupplementaryFigure14.png" loading="lazy" alt="Open full-size Supplementary Figure 14" class="img-responsive"></a><figcaption>Supplementary Figure 14. Pleiotropy robustness map for priority proteins. The OpenGWAS label refers to INTERVAL SomaScan.</figcaption></figure>
+</div></div></section>
+<section id="single-cell" class="tab-pane" role="tabpanel" aria-labelledby="tab-single-cell" tabindex="0">
+<div class="alert"><h2 class="section-title">Single-Cell</h2><p>Tumour-context analyses were performed for selected prioritized genes: TLR1, PARK7, DNPH1, MST1 and EFNA1.</p>
+</div><div class="card"><h3 class="card-header">TISCH2 single-cell RNA heatmaps</h3><div class="gallery">
+<figure><a href="r2-corrected/figures/SupplementaryFigure11.png"><img src="r2-corrected/figures/SupplementaryFigure11.png" loading="lazy" alt="Open full-size Supplementary Figure 11" class="img-responsive"></a><figcaption>Supplementary Figure 11. TISCH2 single-cell major-lineage expression heatmap.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure12.png"><img src="r2-corrected/figures/SupplementaryFigure12.png" loading="lazy" alt="Open full-size Supplementary Figure 12" class="img-responsive"></a><figcaption>Supplementary Figure 12. TISCH2 single-cell minor-lineage expression heatmap.</figcaption></figure>
+</div>
+<p>TISCH2 EMTAB-8107 single-cell RNA-seq data were used to identify dominant cell-type enrichment at malignancy, major-lineage and minor-lineage annotation levels; expression was summarised as the mean normalised expression across cells within each annotated cluster, and the cluster with the highest mean expression is the one reported. Human Protein Atlas v26 annotations were used as contextual support for proteins absent from or weakly represented in TISCH2. These analyses were not used as causal validation.</p>
+</div><div class="card"><h3 class="card-header">TCGA and CPTAC tumour context</h3><p>TCGA-BRCA level 3 RNA-seq data (UCSC Xena HiSeqV2), on a log₂-transformed normalised expression scale, were used to evaluate tumour versus adjacent normal expression, tested by Wilcoxon rank-sum test, and immune-signature correlations, quantified as Spearman correlations between gene expression and immune-signature scores, with Benjamini-Hochberg FDR correction applied within each analysis. All 114 adjacent normal samples came from patients who also contributed one of the 1,097 primary tumours; because the rank-sum test does not account for this pairing, the tumour-normal comparisons were treated as exploratory.</p>
+<p>In CPTAC, PARK7, DNPH1, MST1 and EFNA1 proteins were quantified in 125 tumours and TLR1 in 17; PARK7 and EFNA1 protein abundance correlated negatively with macrophage scores (ρ = −0.35 and −0.37 for M1 macrophages), and MST1 correlated positively with the stromal score (ρ = 0.56).</p>
+<p class="links"><a href="r2-corrected/tables/S10_integrated_tumour_context_annotation_summary.tsv" download>Supplementary Table 10 · Integrated tumour-context annotation summary</a></p>
+<div class="gallery">
+<figure><a href="r2-corrected/figures/SupplementaryFigure9.png"><img src="r2-corrected/figures/SupplementaryFigure9.png" loading="lazy" alt="Open full-size Supplementary Figure 9" class="img-responsive"></a><figcaption>Supplementary Figure 9. TCGA-BRCA immune-signature correlations for prioritized proteins.</figcaption></figure>
+<figure><a href="r2-corrected/figures/SupplementaryFigure10.png"><img src="r2-corrected/figures/SupplementaryFigure10.png" loading="lazy" alt="Open full-size Supplementary Figure 10" class="img-responsive"></a><figcaption>Supplementary Figure 10. CPTAC-BRCA protein-immune correlations for prioritized proteins.</figcaption></figure>
+</div>
+</div></section>
+<section id="mediation" class="tab-pane" role="tabpanel" aria-labelledby="tab-mediation" tabindex="0">
+<div class="alert"><h2 class="section-title">Mediation</h2><p>Fifty-six plasma NMR metabolites from the Nightingale Health platform were evaluated as candidate mediators.</p>
+</div><div class="card"><h3 class="card-header">Mediation paths</h3><figure><a href="r2-corrected/figures/Figure5_mediation_paths.png"><img src="r2-corrected/figures/Figure5_mediation_paths.png" loading="lazy" alt="Open full-size Figure 5" class="img-responsive"></a><figcaption>Figure 5. Protein-metabolite-breast cancer mediation paths. Bars show indirect-effect estimates from two-step mediation MR using the product-of-coefficients method with a weighted-median step-2 estimator, matching Table 2, with 95% confidence intervals. Labels give the indirect-effect p-value and Benjamini-Hochberg q-value.</figcaption></figure>
+</div><div class="card"><h3 class="card-header">Mediation evidence table</h3><p>Locus-by-locus metabolite-cancer colocalization across 29,475 genomic windows identified shared signals at 19 distinct regions (PPH4 ≥ 0.80), most prominently at 9q34 (ABO), 12q24 and the major histocompatibility complex region (Supplementary Table 5; Supplementary Figure 6). The 9q34 region showed high PPH4 for eight of the nine metabolites (maximum 0.998) and the 12q24 region for all nine (maximum 0.997) with breast cancer. Metabolite MR identified nine of the 56 metabolites at FDR &lt; 0.05, comprising HDL-related, phospholipid, fatty-acid and lipoprotein-particle traits with positive estimates and TG_by_PG with an inverse estimate. Candidate triplets combined breast cancer-associated proteins and metabolites with a protein–metabolite association, each meeting FDR &lt; 0.05 in its respective screen. Two-step mediation MR was performed for 25 eligible triplets (Table 2; Supplementary Table 9; Figure 5). Six paths showed nominal weighted-median indirect effects (ABO, PILRB, ADAM15 and PILRA through TG_by_PG, and ABO and FGL1 through total lipoprotein particle concentration (Total_P)), none of which survived Benjamini-Hochberg correction across the 25 triplets (minimum q = 0.096).</p>
+<p>The IVW sensitivity analysis yielded 22 FDR-significant indirect effects across the same 25 triplets, indicating substantial estimator dependence (Supplementary Table 9, Panel B). None of the six nominal weighted-median paths had strong protein–breast cancer colocalization. Protein–metabolite colocalization was not recomputed, and strong support across all three components was therefore not established.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable Nominal weighted-median indirect effects"><table class="data-table" aria-label="Nominal weighted-median indirect effects"><thead><tr><th scope="col">Protein</th><th scope="col">Metabolite</th><th scope="col">Indirect effect</th><th scope="col">95% CI</th><th scope="col">P</th><th scope="col">BH q</th></tr></thead><tbody><tr><td>ABO</td><td>TG_by_PG</td><td>0.00157</td><td>0.0005 to 0.00263</td><td>0.00385</td><td>0.096</td></tr><tr><td>PILRB</td><td>TG_by_PG</td><td>-0.00055</td><td>-0.00099 to -0.0001</td><td>0.0155</td><td>0.139</td></tr><tr><td>ADAM15</td><td>TG_by_PG</td><td>0.00091</td><td>0.00014 to 0.00168</td><td>0.0201</td><td>0.139</td></tr><tr><td>PILRA</td><td>TG_by_PG</td><td>-0.00058</td><td>-0.00108 to -8e-05</td><td>0.0223</td><td>0.139</td></tr><tr><td>ABO</td><td>Total_P</td><td>0.00254</td><td>1e-05 to 0.00507</td><td>0.0487</td><td>0.199</td></tr><tr><td>FGL1</td><td>Total_P</td><td>0.03693</td><td>9e-05 to 0.07376</td><td>0.0495</td><td>0.199</td></tr></tbody></table></div><p>Metabolite instruments were genome-wide significant variants (p &lt; 5 × 10⁻⁸) retained after 500 kb distance-based clumping and F &gt; 10.</p>
+<p>In rs1260326-exclusion sensitivity analysis, all nine metabolites remained associated with breast cancer (IVW p &lt; 0.05); the GCKR region itself showed no shared metabolite-breast cancer signal (maximum PPH4 = 0.011).</p>
+<p>The six nominal paths were evaluated for multivariable MR feasibility. None met the criterion of three independent shared instruments. The mediation results remain hypothesis-generating (Supplementary Tables 5, 9 and 12; Figure 5).</p>
+<p class="links"><a href="r2-corrected/tables/S05_metabolite_cancer_colocalization_results.tsv" download>Metabolite–cancer colocalization</a> · <a href="r2-corrected/tables/S09_two_step_mediation_mr_three_leg_pairwise_colocalization_and_rs1260326_exclusion_se.tsv" download>Two-step mediation and sensitivity analyses</a> · <a href="r2-corrected/tables/S12_mvmr_feasibility_assessment_for_the_six_nominal_protein_metabolite_paths.tsv" download>Multivariable MR feasibility</a></p>
+</div><div class="card"><h3 class="card-header">Metabolite–cancer colocalization</h3><figure><a href="r2-corrected/figures/SupplementaryFigure6.png"><img src="r2-corrected/figures/SupplementaryFigure6.png" loading="lazy" alt="Open full-size Supplementary Figure 6" class="img-responsive"></a><figcaption>Supplementary Figure 6. Metabolite-cancer colocalization across genomic windows.</figcaption></figure>
+</div></section>
+<section id="sensitivity" class="tab-pane" role="tabpanel" aria-labelledby="tab-sensitivity" tabindex="0">
+<div class="alert"><h2 class="section-title">Cross-platform pQTL sensitivity</h2><p>These analyses substitute an external pQTL instrument for the FinnGen instrument while retaining the same cancer outcome GWAS.</p>
+<p class="links"><a href="r2-corrected/tables/S13_cross_platform_pqtl_sensitivity_analysis_aric_somascan_and_opengwas_interval_somas.tsv" download>ARIC and INTERVAL</a> · <a href="r2-corrected/tables/S15_aric_cis_pqtl_coverage_and_protein_cancer_mr_results.tsv" download>ARIC coverage</a> · <a href="r2-corrected/tables/S16_decode_batch_mr_results.tsv" download>deCODE MR results</a> · <a href="r2-corrected/tables/S18_decode_cross_platform_pqtl_sensitivity_summary.tsv" download>deCODE sensitivity summary</a></p>
+</div><div class="card"><h3 class="card-header">deCODE cohort sensitivity analysis</h3><p>deCODE sensitivity analyses supported TLR1 (OR 1.43, p = 5.1 × 10⁻¹²), PARK7 (OR 0.75, p = 1.9 × 10⁻⁶) and MST1 (OR 1.02, p = 1.7 × 10⁻⁴) for breast cancer and ABO for endometrial cancer (OR 1.05, p = 6.4 × 10⁻⁵), all directionally concordant. ABO could not be evaluated against breast cancer in deCODE because neither instrument variant was available in both datasets, and deCODE has no aptamer for EFNA1 or DNPH1.</p>
+<figure><a href="r2-corrected/figures/Figure7_deCODE_sensitivity.png"><img src="r2-corrected/figures/Figure7_deCODE_sensitivity.png" loading="lazy" alt="Open full-size Figure 7" class="img-responsive"></a><figcaption>Figure 7. deCODE cross-platform pQTL sensitivity analysis. Horizontal bars show −log₁₀(P) for the deCODE MR estimates. The dashed line marks P = 0.05. Colours and symbols show direction concordance with the FinnGen discovery estimates, nominal significance and whether an association was evaluable. Odds ratios are omitted because protein measurement scales differ by assay.</figcaption></figure>
+</div><div class="card"><h3 class="card-header">ARIC cohort sensitivity analysis</h3><p>In ARIC, eight of the 17 breast cancer proteins had an available cis instrument; five were directionally concordant (MST1, PARK7, FGL1, ABO and SAT2), of which MST1 (p = 6.0 × 10⁻⁹) and PARK7 (p = 1.8 × 10⁻⁵) were significant, and three were direction-discordant (PILRA, SWAP70 and TREML2). ABO was also concordant for endometrial cancer (OR 1.052, p = 1.2 × 10⁻⁴).</p>
+<figure><a href="r2-corrected/figures/Figure6_ARIC_cross_platform_sensitivity.png"><img src="r2-corrected/figures/Figure6_ARIC_cross_platform_sensitivity.png" loading="lazy" alt="Open full-size Figure 6" class="img-responsive"></a><figcaption>Figure 6. Cross-platform pQTL sensitivity analysis of MR-prioritized protein associations in ARIC SomaScan. Discovery estimates from FinnGen Olink are compared with ARIC SomaScan estimates for the eight breast cancer proteins with available cis-pQTL instruments and for ABO against endometrial cancer. Five breast cancer proteins and endometrial ABO were directionally concordant, and PILRA, SWAP70 and TREML2 were discordant; all discovery instruments are cis-pQTLs with F &gt; 30.</figcaption></figure>
+</div><div class="card"><h3 class="card-header">INTERVAL sensitivity analysis</h3><p>INTERVAL instruments from Sun et al. [34] were obtained from the full summary statistics deposited in the GWAS Catalog.</p>
+<p>INTERVAL supported ABO for breast cancer (IVW OR 1.053, p = 0.007) and was directionally concordant for ABO and endometrial cancer (IVW p = 0.14; weighted median p = 0.042) and for PARK7 (p = 0.13 and 0.23 for the two aptamers); the INTERVAL TLR1 aptamer had no genome-wide significant variant, and MST1, EFNA1 and DNPH1 were not measured.</p>
+<figure><a href="r2-corrected/figures/SupplementaryFigure8.png"><img src="r2-corrected/figures/SupplementaryFigure8.png" loading="lazy" alt="Open full-size Supplementary Figure 8" class="img-responsive"></a><figcaption>Supplementary Figure 8. INTERVAL SomaScan cross-platform pQTL sensitivity analysis. The OpenGWAS label in the figure refers to the INTERVAL comparison.</figcaption></figure>
+</div><div class="card"><h3 class="card-header">Fenland TLR1 aptamers</h3><p>In Fenland, the two TLR1 aptamers gave opposing associations at the coding variant rs5743618 (aptamer 16324-38, β = +0.113, p = 4.7 × 10⁻¹⁴; aptamer 11149-3, β = −0.064, p = 1.5 × 10⁻⁵).</p>
+</div></section>
+<footer><a href="sha256.json" download>SHA-256 checksums</a></footer>
+</main>
+
+<dialog id="figure-viewer" aria-label="Full-size figure">
+  <div class="viewer-actions">
+    <a id="open-image" target="_blank" rel="noopener">Open image in new tab</a>
+    <button id="close-figure" type="button" autofocus>Close</button>
+  </div>
+  <img id="enlarged-figure" alt="">
+</dialog><script>
+const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+const dataset = document.getElementById("dataset");
+const search = document.getElementById("table-search");
+const header = document.getElementById("table-head");
+const table = document.getElementById("table-body");
+const status = document.getElementById("table-status");
+const previous = document.getElementById("previous-page");
+const next = document.getElementById("next-page");
+const download = document.getElementById("download-table");
+const pageSize = 10;
+const panelControl = document.getElementById("table-panel-control");
+const panelSelect = document.getElementById("table-panel");
+const tableNotes = document.getElementById("table-notes");
+let tablePanels = [];
+let page = 1;
+let columns = [];
+let rows = [];
+let state = "";
+let requestId = 0;
+
+function showTab(selected, updateHash) {
+  for (const tab of tabs) {
+    const active = tab === selected;
+    tab.tabIndex = active ? 0 : -1;
+    tab.setAttribute("aria-selected", String(active));
+    const panel = document.getElementById(tab.getAttribute("aria-controls"));
+    panel.hidden = !active;
+    panel.classList.toggle("shown", active);
+  }
+  if (updateHash) {
+    history.replaceState(null, "", "#" + selected.getAttribute("aria-controls"));
+    window.scrollTo(0, 0);
+  }
+  if (selected.id === "tab-data" && (state === "" || state === "error")) loadTable();
+}
+for (const tab of tabs) tab.addEventListener("click", () => showTab(tab, true));
+document.querySelector('[role="tablist"]').addEventListener("keydown", (event) => {
+  const active = tabs.indexOf(document.activeElement);
+  const offsets = { ArrowRight: active + 1, ArrowLeft: active - 1, Home: 0, End: tabs.length - 1 };
+  if (!(event.key in offsets)) return;
+  event.preventDefault();
+  const target = tabs[(offsets[event.key] + tabs.length) % tabs.length];
+  target.focus();
+  showTab(target, true);
+});
+
+function addRow(parent, tag, values) {
+  const row = document.createElement("tr");
+  for (const value of values) {
+    const cell = document.createElement(tag);
+    if (tag === "th") cell.scope = "col";
+    cell.textContent = value;
+    row.appendChild(cell);
+  }
+  parent.appendChild(row);
+}
+
+function draw() {
+  header.replaceChildren();
+  table.replaceChildren();
+  if (columns.length) addRow(header, "th", columns);
+  const query = search.value.trim().toLowerCase();
+  const filtered = query ? rows.filter((row) => row.some((cell) => cell.toLowerCase().includes(query))) : rows;
+  const first = (page - 1) * pageSize;
+  const last = Math.min(first + pageSize, filtered.length);
+  for (const row of filtered.slice(first, last)) addRow(table, "td", row);
+  previous.disabled = state !== "ready" || page === 1;
+  next.disabled = state !== "ready" || last === filtered.length;
+  if (state === "ready") {
+    status.textContent = filtered.length ? (first + 1) + "–" + last + " of " + filtered.length.toLocaleString() + " rows" : "No matching rows.";
+  }
+}
+
+function discoveryRows({ columns, rows }) {
+  const col = (key) => columns.indexOf(key);
+  const matches = rows.filter((row) =>
+    row[col("cancer_outcome")].endsWith("_GCST010098") &&
+    row[col("is_primary_estimate")] === "True" &&
+    row[col("FDR")] !== "" && Number(row[col("FDR")]) < 0.05
+  );
+  matches.sort((a, b) => Number(a[col("FDR")]) - Number(b[col("FDR")]));
+  return {
+    columns: ["Protein", "SNPs", "OR", "95% CI", "Primary q"],
+    rows: matches.map((row) => [
+      row[col("protein")], row[col("n_instruments")], row[col("OR")],
+      row[col("OR_95CI_lower")] + "–" + row[col("OR_95CI_upper")], row[col("FDR")]
+    ]),
+    notes: []
+  };
+}
+
+function readPanels(grid) {
+  const panels = [];
+  let panel;
+  for (const row of grid) {
+    const [label, ...cells] = row;
+    if (!cells.some((cell) => cell !== "")) {
+      if (/^Panel [A-Z]\. /.test(label)) {
+        panel = { label, columns: [], rows: [], notes: [] };
+        panels.push(panel);
+      } else if (label && panel) {
+        panel.notes.push(label);
+      }
+      continue;
+    }
+    if (!panel) {
+      panel = { columns: [], rows: [], notes: [] };
+      panels.push(panel);
+    }
+    if (!panel.columns.length) {
+      panel.columns = [label, ...cells];
+      while (panel.columns.at(-1) === "") panel.columns.pop();
+    } else {
+      panel.rows.push(row.slice(0, panel.columns.length));
+    }
+  }
+  if (!panels.length || panels.some((part) => !part.columns.length)) throw new Error("Invalid table");
+  return panels;
+}
+
+function displayPanel() {
+  const { columns: names, rows: fields, notes } = tablePanels[Number(panelSelect.value)];
+  columns = names;
+  rows = fields;
+  tableNotes.textContent = notes.join(" ");
+  tableNotes.hidden = !notes.length;
+  search.value = "";
+  page = 1;
+  draw();
+}
+
+async function loadTable() {
+  const current = ++requestId;
+  const option = dataset.selectedOptions[0];
+  download.href = option.value;
+  header.closest("table").classList.toggle("discoveries", option.hasAttribute("data-discoveries"));
+  state = "loading";
+  panelControl.hidden = true;
+  tableNotes.hidden = true;
+  search.value = "";
+  page = 1;
+  columns = [];
+  rows = [];
+  draw();
+  status.textContent = "Loading table…";
+  try {
+    const response = await fetch(option.value);
+    if (!response.ok) throw new Error("Table unavailable");
+    const text = await response.text();
+    if (current !== requestId) return;
+    const decoded = text.replace(/\r?\n$/, "").split(/\r?\n/).map((line) => line.split("\t"));
+    if (!decoded.length || decoded.some((row) => row.length !== decoded[0].length)) throw new Error("Invalid table");
+    tablePanels = readPanels(decoded);
+    if (option.hasAttribute("data-discoveries")) tablePanels = [discoveryRows(tablePanels[0])];
+    panelSelect.replaceChildren(...tablePanels.map((part, index) => new Option(part.label ?? "Results", index)));
+    panelControl.hidden = tablePanels.length < 2;
+    state = "ready";
+    displayPanel();
+  } catch {
+    if (current !== requestId) return;
+    state = "error";
+    status.textContent = "The table could not be displayed. Use the TSV download.";
+  }
+}
+dataset.addEventListener("change", loadTable);
+panelSelect.addEventListener("change", displayPanel);
+search.addEventListener("input", () => { page = 1; draw(); });
+previous.addEventListener("click", () => { page -= 1; draw(); });
+next.addEventListener("click", () => { page += 1; draw(); });
+document.querySelector(".navbar").hidden = false;
+document.getElementById("table-controls").hidden = false;
+showTab(tabs.find((tab) => "#" + tab.getAttribute("aria-controls") === location.hash) || tabs[0], false);
+
+for (const shortcut of document.querySelectorAll("[data-jump]")) {
+  shortcut.addEventListener("click", () => {
+    const target = document.getElementById("tab-" + shortcut.dataset.jump);
+    showTab(target, true);
+    target.focus();
+  });
+}
+
+const hits = document.getElementById("hits");
+const hitRows = [...hits.querySelectorAll("tbody tr")];
+const hitSearch = document.getElementById("hit-search");
+const hitPrevious = document.getElementById("hit-previous");
+const hitNext = document.getElementById("hit-next");
+const hitStatus = document.getElementById("hit-status");
+let hitPage = 1;
+
+function drawHits() {
+  const query = hitSearch.value.trim().toLowerCase();
+  const matches = hitRows.filter((row) =>
+    [...row.cells].some((cell) => cell.textContent.toLowerCase().includes(query)));
+  const start = (hitPage - 1) * pageSize;
+  const end = Math.min(start + pageSize, matches.length);
+  for (const row of hitRows) row.hidden = true;
+  for (const row of matches.slice(start, end)) row.hidden = false;
+  hitPrevious.disabled = hitPage === 1;
+  hitNext.disabled = end === matches.length;
+  hitStatus.textContent = matches.length ? (start + 1) + "–" + end + " of " + matches.length + " rows" : "No matching rows.";
+}
+
+hitSearch.addEventListener("input", () => { hitPage = 1; drawHits(); });
+hitPrevious.addEventListener("click", () => { hitPage -= 1; drawHits(); });
+hitNext.addEventListener("click", () => { hitPage += 1; drawHits(); });
+document.getElementById("hit-pager").hidden = false;
+drawHits();
+
+const viewer = document.getElementById("figure-viewer");
+const enlargedImage = document.getElementById("enlarged-figure");
+const openImage = document.getElementById("open-image");
+let selectedFigure;
+
+for (const link of document.querySelectorAll("figure a")) {
+  link.addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    selectedFigure = link;
+    enlargedImage.src = link.href;
+    enlargedImage.alt = link.closest("figure").querySelector("figcaption").textContent;
+    openImage.href = link.href;
+    viewer.showModal();
+  });
+}
+document.getElementById("close-figure").addEventListener("click", () => viewer.close());
+viewer.addEventListener("click", (event) => { if (event.target === viewer) viewer.close(); });
+viewer.addEventListener("close", () => selectedFigure.focus());
+</script>
+</body>
+</html>

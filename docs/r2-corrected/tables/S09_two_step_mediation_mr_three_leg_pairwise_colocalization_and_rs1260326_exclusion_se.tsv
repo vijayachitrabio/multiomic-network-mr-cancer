@@ -1,0 +1,85 @@
+Supplementary Table 9. Two-step mediation MR, three-leg pairwise colocalization and rs1260326-exclusion sensitivity analyses																			
+																			
+Panel A. Two-step mediation MR, weighted median step-2 estimator - source of main-text Table 2																			
+protein	metabolite	cancer	step1_method	step1_nsnp	step1_b	step1_se	step1_p	step2_method	step2_nsnp	step2_b	step2_se	step2_p	b_indirect	se_indirect	ci95_lo	ci95_hi	p_indirect	q_BH_25_triplets	b_total
+ABO	TG_by_PG	Breast	Wald ratio	1	-0.01906	0.00307	5.19e-10	Weighted median	198	-0.0823	0.0252	0.00109	0.00157	0.00054	0.0005	0.00263	0.00385	0.096	0.0357
+PILRB	TG_by_PG	Breast	MR-RAPS simple	2	0.00664	0.00184	0.000314	Weighted median	198	-0.0823	0.0252	0.00109	-0.00055	0.00023	-0.00099	-0.0001	0.0155	0.139	0.0158
+ADAM15	TG_by_PG	Breast	MR-RAPS simple	2	-0.01111	0.00336	0.000938	Weighted median	198	-0.0823	0.0252	0.00109	0.00091	0.00039	0.00014	0.00168	0.0201	0.139	-0.0331
+PILRA	TG_by_PG	Breast	MR-RAPS simple	2	0.00708	0.00221	0.00138	Weighted median	198	-0.0823	0.0252	0.00109	-0.00058	0.00025	-0.00108	-8e-05	0.0223	0.139	0.0178
+ABO	Total_P	Breast	Wald ratio	1	0.03372	0.0031	1.76e-27	Weighted median	143	0.0754	0.0376	0.045	0.00254	0.00129	1e-05	0.00507	0.0487	0.199	0.0357
+FGL1	Total_P	Breast	MR-RAPS overdispersed	3	0.48952	0.04957	5.31e-23	Weighted median	143	0.0754	0.0376	0.045	0.03693	0.01879	9e-05	0.07376	0.0495	0.199	-0.0283
+																			
+Panel B. Step-2 estimator sensitivity: weighted median versus inverse-variance weighted, all 25 triplets																			
+protein	metabolite	cancer	step1_method	step1_nsnp	step1_b	step1_se	step1_p	step2_method	step2_nsnp	step2_b	step2_se	step2_p	b_indirect	se_indirect	ci95_lo	ci95_hi	p_indirect	q_BH_25_triplets	b_total
+ABO	ApoA1	Breast	Wald ratio	1	0.0134	0.00302	9.07e-06	Inverse variance weighted	148	0.1	0.0344	0.0036	0.00134	0.00055	0.00026	0.00242	0.0149	0.023	0.0357
+ABO	ApoA1	Breast	Wald ratio	1	0.0134	0.00302	9.07e-06	Weighted median	148	0.0599	0.0305	0.0493	0.0008	0.00045	-7e-05	0.00168	0.0722	0.201	0.0357
+ABO	PUFA	Breast	Wald ratio	1	0.03118	0.00321	2.71e-22	Inverse variance weighted	133	0.0972	0.0328	0.00306	0.00303	0.00107	0.00093	0.00513	0.00461	0.016	0.0357
+ABO	PUFA	Breast	Wald ratio	1	0.03118	0.00321	2.71e-22	Weighted median	133	0.014	0.0305	0.647	0.00044	0.00095	-0.00143	0.0023	0.647	0.65	0.0357
+ABO	Phosphatidylc	Breast	Wald ratio	1	0.02775	0.00309	2.5e-19	Inverse variance weighted	131	0.0962	0.0338	0.00445	0.00267	0.00098	0.00074	0.0046	0.0067	0.017	0.0357
+ABO	Phosphatidylc	Breast	Wald ratio	1	0.02775	0.00309	2.5e-19	Weighted median	131	0.0372	0.0336	0.268	0.00103	0.00094	-0.00081	0.00287	0.271	0.399	0.0357
+ABO	Phosphoglyc	Breast	Wald ratio	1	0.02808	0.00312	2.3e-19	Inverse variance weighted	130	0.0994	0.0358	0.00543	0.00279	0.00105	0.00073	0.00485	0.0079	0.017	0.0357
+ABO	Phosphoglyc	Breast	Wald ratio	1	0.02808	0.00312	2.3e-19	Weighted median	130	0.0371	0.0359	0.302	0.00104	0.00102	-0.00095	0.00303	0.305	0.401	0.0357
+ABO	Sphingomyelins	Breast	Wald ratio	1	0.0396	0.00308	8.9e-38	Inverse variance weighted	132	0.0853	0.0285	0.00274	0.00338	0.00116	0.00111	0.00565	0.00354	0.016	0.0357
+ABO	Sphingomyelins	Breast	Wald ratio	1	0.0396	0.00308	8.9e-38	Weighted median	132	0.0257	0.0269	0.34	0.00102	0.00107	-0.00108	0.00312	0.341	0.407	0.0357
+ABO	TG_by_PG	Breast	Wald ratio	1	-0.01906	0.00307	5.19e-10	Inverse variance weighted	198	-0.062	0.0232	0.00765	0.00118	0.00048	0.00024	0.00213	0.0143	0.023	0.0357
+ABO	TG_by_PG	Breast	Wald ratio	1	-0.01906	0.00307	5.19e-10	Weighted median	198	-0.0823	0.0252	0.00109	0.00157	0.00054	0.0005	0.00263	0.00385	0.096	0.0357
+ABO	Total_P	Breast	Wald ratio	1	0.03372	0.0031	1.76e-27	Inverse variance weighted	143	0.1074	0.0354	0.00244	0.00362	0.00124	0.00119	0.00605	0.00351	0.016	0.0357
+ABO	Total_P	Breast	Wald ratio	1	0.03372	0.0031	1.76e-27	Weighted median	143	0.0754	0.0376	0.045	0.00254	0.00129	1e-05	0.00507	0.0487	0.199	0.0357
+ABO	Total_PL	Breast	Wald ratio	1	0.03343	0.00314	1.87e-26	Inverse variance weighted	131	0.0971	0.0355	0.00631	0.00324	0.00123	0.00084	0.00565	0.00816	0.017	0.0357
+ABO	Total_PL	Breast	Wald ratio	1	0.03343	0.00314	1.87e-26	Weighted median	131	0.0443	0.0317	0.162	0.00148	0.00107	-0.00061	0.00358	0.165	0.277	0.0357
+ADAM15	HDL_C	Breast	MR-RAPS simple	2	0.00717	0.00319	0.0244	Inverse variance weighted	179	0.1058	0.0263	5.95e-05	0.00076	0.00039	0	0.00152	0.0496	0.053	-0.0331
+ADAM15	HDL_C	Breast	MR-RAPS simple	2	0.00717	0.00319	0.0244	Weighted median	179	0.052	0.0276	0.0595	0.00037	0.00026	-0.00013	0.00088	0.148	0.277	-0.0331
+ADAM15	PUFA	Breast	MR-RAPS simple	2	-0.01067	0.00351	0.00238	Inverse variance weighted	133	0.0972	0.0328	0.00306	-0.00104	0.00049	-0.002	-8e-05	0.0339	0.042	-0.0331
+ADAM15	PUFA	Breast	MR-RAPS simple	2	-0.01067	0.00351	0.00238	Weighted median	133	0.014	0.0305	0.647	-0.00015	0.00033	-0.00079	0.0005	0.65	0.65	-0.0331
+ADAM15	TG_by_PG	Breast	MR-RAPS simple	2	-0.01111	0.00336	0.000938	Inverse variance weighted	198	-0.062	0.0232	0.00765	0.00069	0.00033	4e-05	0.00134	0.0379	0.045	-0.0331
+ADAM15	TG_by_PG	Breast	MR-RAPS simple	2	-0.01111	0.00336	0.000938	Weighted median	198	-0.0823	0.0252	0.00109	0.00091	0.00039	0.00014	0.00168	0.0201	0.139	-0.0331
+FGL1	HDL_C	Breast	MR-RAPS overdispersed	3	-0.64659	0.06814	2.32e-21	Inverse variance weighted	179	0.1058	0.0263	5.95e-05	-0.0684	0.0185	-0.10466	-0.03214	0.000218	0.005	-0.0283
+FGL1	HDL_C	Breast	MR-RAPS overdispersed	3	-0.64659	0.06814	2.32e-21	Weighted median	179	0.052	0.0276	0.0595	-0.03365	0.01821	-0.06933	0.00204	0.0646	0.201	-0.0283
+FGL1	PUFA	Breast	MR-RAPS overdispersed	3	-0.32286	0.03269	5.28e-23	Inverse variance weighted	133	0.0972	0.0328	0.00306	-0.03138	0.01106	-0.05306	-0.0097	0.00456	0.016	-0.0283
+FGL1	PUFA	Breast	MR-RAPS overdispersed	3	-0.32286	0.03269	5.28e-23	Weighted median	133	0.014	0.0305	0.647	-0.00451	0.00985	-0.02382	0.0148	0.647	0.65	-0.0283
+FGL1	Phosphatidylc	Breast	MR-RAPS overdispersed	3	0.93037	0.09759	1.52e-21	Inverse variance weighted	131	0.0962	0.0338	0.00445	0.08949	0.03284	0.02513	0.15386	0.00642	0.017	-0.0283
+FGL1	Phosphatidylc	Breast	MR-RAPS overdispersed	3	0.93037	0.09759	1.52e-21	Weighted median	131	0.0372	0.0336	0.268	0.03463	0.03146	-0.02703	0.09628	0.271	0.399	-0.0283
+FGL1	Phosphoglyc	Breast	MR-RAPS overdispersed	3	-0.2898	0.0294	6.3e-23	Inverse variance weighted	130	0.0994	0.0358	0.00543	-0.02881	0.01076	-0.04991	-0.00771	0.00745	0.017	-0.0283
+FGL1	Phosphoglyc	Breast	MR-RAPS overdispersed	3	-0.2898	0.0294	6.3e-23	Weighted median	130	0.0371	0.0359	0.302	-0.01076	0.01047	-0.03128	0.00977	0.304	0.401	-0.0283
+FGL1	Sphingomyelins	Breast	MR-RAPS overdispersed	3	-0.75606	0.08051	5.97e-21	Inverse variance weighted	132	0.0853	0.0285	0.00274	-0.06451	0.02261	-0.10882	-0.0202	0.00432	0.016	-0.0283
+FGL1	Sphingomyelins	Breast	MR-RAPS overdispersed	3	-0.75606	0.08051	5.97e-21	Weighted median	132	0.0257	0.0269	0.34	-0.01945	0.02047	-0.05957	0.02067	0.342	0.407	-0.0283
+FGL1	TG_by_PG	Breast	MR-RAPS overdispersed	3	0.00795	0.00337	0.0182	Inverse variance weighted	198	-0.062	0.0232	0.00765	-0.00049	0.00028	-0.00104	5e-05	0.0771	0.077	-0.0283
+FGL1	TG_by_PG	Breast	MR-RAPS overdispersed	3	0.00795	0.00337	0.0182	Weighted median	198	-0.0823	0.0252	0.00109	-0.00065	0.00034	-0.00132	2e-05	0.0557	0.199	-0.0283
+FGL1	Total_P	Breast	MR-RAPS overdispersed	3	0.48952	0.04957	5.31e-23	Inverse variance weighted	143	0.1074	0.0354	0.00244	0.05259	0.01815	0.01701	0.08816	0.00377	0.016	-0.0283
+FGL1	Total_P	Breast	MR-RAPS overdispersed	3	0.48952	0.04957	5.31e-23	Weighted median	143	0.0754	0.0376	0.045	0.03693	0.01879	9e-05	0.07376	0.0495	0.199	-0.0283
+FGL1	Total_PL	Breast	MR-RAPS overdispersed	3	-0.84572	0.08892	1.89e-21	Inverse variance weighted	131	0.0971	0.0355	0.00631	-0.08208	0.03127	-0.14337	-0.0208	0.00866	0.017	-0.0283
+FGL1	Total_PL	Breast	MR-RAPS overdispersed	3	-0.84572	0.08892	1.89e-21	Weighted median	131	0.0443	0.0317	0.162	-0.03749	0.02708	-0.09056	0.01558	0.166	0.277	-0.0283
+PILRA	Sphingomyelins	Breast	MR-RAPS simple	2	-0.00572	0.00222	0.00989	Inverse variance weighted	132	0.0853	0.0285	0.00274	-0.00049	0.00025	-0.00098	0	0.0506	0.053	0.0178
+PILRA	Sphingomyelins	Breast	MR-RAPS simple	2	-0.00572	0.00222	0.00989	Weighted median	132	0.0257	0.0269	0.34	-0.00015	0.00016	-0.00047	0.00017	0.37	0.421	0.0178
+PILRA	TG_by_PG	Breast	MR-RAPS simple	2	0.00708	0.00221	0.00138	Inverse variance weighted	198	-0.062	0.0232	0.00765	-0.00044	0.00021	-0.00086	-2e-05	0.0405	0.046	0.0178
+PILRA	TG_by_PG	Breast	MR-RAPS simple	2	0.00708	0.00221	0.00138	Weighted median	198	-0.0823	0.0252	0.00109	-0.00058	0.00025	-0.00108	-8e-05	0.0223	0.139	0.0178
+PILRB	TG_by_PG	Breast	MR-RAPS simple	2	0.00664	0.00184	0.000314	Inverse variance weighted	198	-0.062	0.0232	0.00765	-0.00041	0.00019	-0.00079	-4e-05	0.0321	0.042	0.0158
+PILRB	TG_by_PG	Breast	MR-RAPS simple	2	0.00664	0.00184	0.000314	Weighted median	198	-0.0823	0.0252	0.00109	-0.00055	0.00023	-0.00099	-0.0001	0.0155	0.139	0.0158
+TLR1	ApoA1	Breast	Wald ratio	1	-0.01643	0.00488	0.000761	Inverse variance weighted	148	0.1	0.0344	0.0036	-0.00164	0.00075	-0.00311	-0.00018	0.0277	0.041	0.0722
+TLR1	ApoA1	Breast	Wald ratio	1	-0.01643	0.00488	0.000761	Weighted median	148	0.0599	0.0305	0.0493	-0.00098	0.00058	-0.00212	0.00015	0.0895	0.21	0.0722
+TLR1	HDL_C	Breast	Wald ratio	1	-0.01473	0.00476	0.00198	Inverse variance weighted	179	0.1058	0.0263	5.95e-05	-0.00156	0.00064	-0.0028	-0.00031	0.0143	0.023	0.0722
+TLR1	HDL_C	Breast	Wald ratio	1	-0.01473	0.00476	0.00198	Weighted median	179	0.052	0.0276	0.0595	-0.00077	0.00048	-0.0017	0.00017	0.108	0.224	0.0722
+TLR1	Total_P	Breast	Wald ratio	1	-0.01555	0.00502	0.00195	Inverse variance weighted	143	0.1074	0.0354	0.00244	-0.00167	0.00077	-0.00318	-0.00016	0.0303	0.042	0.0722
+TLR1	Total_P	Breast	Wald ratio	1	-0.01555	0.00502	0.00195	Weighted median	143	0.0754	0.0376	0.045	-0.00117	0.0007	-0.00254	0.00019	0.0924	0.21	0.0722
+																			
+Panel C. Pairwise colocalization legs for the six nominal mediation paths																			
+Protein	Metabolite	Cancer	coloc.abf PPH4 (Protein -> Cancer)	coloc.abf PPH4 (Protein -> Metabolite)	coloc.abf PPH4 (Metabolite -> Cancer), max within ±500 kb of protein lead	Evidence Class	Interpretation Note												
+ABO	TG_by_PG	Breast	0.014	not computed	0.997	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+PILRB	TG_by_PG	Breast	0.061	not computed	0.017	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+ADAM15	TG_by_PG	Breast	0	not computed	0.003	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+PILRA	TG_by_PG	Breast	0.06	not computed	0.017	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+ABO	Total_P	Breast	0.014	not computed	0.998	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+FGL1	Total_P	Breast	0.169	not computed	0.002	incomplete_or_weak_coloc	Strong three-component colocalization support was not established.												
+The protein-metabolite leg was not computed for these triplets; because the protein-breast cancer leg was below 0.80 for all six paths, strong three-component colocalization support was not established regardless of that leg. Metabolite windows are GRCh37; protein leads were lifted over from GRCh38.																			
+																			
+Panel D. rs1260326-exclusion metabolite-cancer sensitivity (IVW)																			
+exposure	nsnp	b	pval	nsnp_no_gckr	b_no_gckr	pval_no_gckr	b_change_pct	gckr_in_set	interpretation										
+ApoA1	148	0.1	0.0036	147	0.1039	0.00262	3.8	True	Association retained after excluding rs1260326										
+HDL_C	179	0.1058	5.95e-05	179	0.1058	5.95e-05	0	False	Association retained after excluding rs1260326										
+PUFA	133	0.0972	0.00306	132	0.1073	0.00132	10.3	True	Association retained after excluding rs1260326										
+Phosphatidylc	131	0.0962	0.00445	130	0.1056	0.00211	9.7	True	Association retained after excluding rs1260326										
+Phosphoglyc	130	0.0994	0.00543	129	0.1111	0.00233	11.7	True	Association retained after excluding rs1260326										
+Sphingomyelins	132	0.0853	0.00274	131	0.0877	0.00211	2.8	True	Association retained after excluding rs1260326										
+TG_by_PG	198	-0.062	0.00765	197	-0.0597	0.0119	-3.7	True	Association retained after excluding rs1260326										
+Total_P	143	0.1074	0.00244	142	0.1153	0.00129	7.3	True	Association retained after excluding rs1260326										
+Total_PL	131	0.0971	0.00631	130	0.1066	0.00315	9.8	True	Association retained after excluding rs1260326										

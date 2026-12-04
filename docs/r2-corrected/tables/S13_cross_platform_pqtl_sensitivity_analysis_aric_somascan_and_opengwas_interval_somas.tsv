@@ -1,0 +1,22 @@
+Supplementary Table 13. Cross-platform pQTL sensitivity analysis: ARIC SomaScan and INTERVAL SomaScan																	
+																	
+protein	cancer	tier	discovery_OR_95CI	discovery_p	discovery_dir	ARIC_nSNP	ARIC_method	ARIC_OR_95CI	ARIC_p	ARIC_direction	ARIC_status	INTERVAL_nSNP	INTERVAL_method	INTERVAL_OR_95CI	INTERVAL_p	INTERVAL_direction	INTERVAL_status
+TLR1	Breast	T1	1.075 [1.053-1.097]	5.12e-12	↑	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+PARK7	Breast	T1	0.919 [0.888-0.952]	1.94e-06	↓	1	Wald ratio	0.816 [0.744-0.896]	1.79e-05	↓	concordant, p < 0.05	2	Inverse variance weighted (PARK7.5016.61.2)	0.962 [0.904-1.024]	0.228	↓	concordant, not significant
+DNPH1	Breast	T1	1.063 [1.034-1.092]	1.51e-05	↑	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+ABO	Endometrial	T1	1.049 [1.028-1.070]	4.38e-06	↑	6	Inverse variance weighted	1.052 [1.025-1.080]	0.000125	↑	concordant, p < 0.05	3	Inverse variance weighted (ABO.9253.52.3)	1.105 [0.969-1.259]	0.135	↑	concordant, not significant
+EFNA1	Breast	T2a‡	0.910 [0.880-0.941]	4.39e-08	↓	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+CASP8	Breast	T2a	0.924 [0.897-0.952]	2.22e-07	↓	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+CD160	Breast	T2a	0.935 [0.906-0.964]	2.4e-05	↓	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+SWAP70	Breast	T2a	0.935 [0.904-0.968]	0.000136	↓	1	Wald ratio	1.085 [1.042-1.129]	6.3e-05	↑	direction-discordant	0	—	—	—	—	— (no instrument)
+MST1	Breast	T2b	1.026 [1.012-1.039]	0.00017	↑	7	Inverse variance weighted	1.031 [1.020-1.041]	5.98e-09	↑	concordant, p < 0.05	0	—	—	—	—	— (no instrument)
+ADA	Breast	T2b	1.044 [1.025-1.064]	4.77e-06	↑	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+LAYN	Breast	T2b	1.067 [1.035-1.099]	2.32e-05	↑	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+ABO	Breast	T2c	1.036 [1.023-1.050]	1.57e-07	↑	5	Inverse variance weighted	1.022 [0.994-1.051]	0.127	↑	concordant, not significant	3	Inverse variance weighted (ABO.9253.52.3)	1.053 [1.014-1.093]	0.0069	↑	concordant, p < 0.05
+ADAM15	Breast	T2c	0.967 [0.953-0.982]	1.38e-05	↓	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+FGL1	Breast	T2c	0.972 [0.959-0.986]	7.79e-05	↓	3	Inverse variance weighted	0.981 [0.960-1.003]	0.0961	↓	concordant, not significant	0	—	—	—	—	— (no instrument)
+PILRA	Breast	T2c	1.018 [1.008-1.028]	0.000383	↑	24	Inverse variance weighted	0.982 [0.974-0.991]	3.48e-05	↓	direction-discordant	0	—	—	—	—	— (no instrument)
+PILRB	Breast	T2c	1.016 [1.008-1.024]	0.000137	↑	0	—	—	—	—	— (no instrument)	0	—	—	—	—	— (no instrument)
+TREML2	Breast	T2c	1.043 [1.018-1.069]	0.000661	↑	3	Inverse variance weighted	0.947 [0.895-1.001]	0.0546	↓	direction-discordant	0	—	—	—	—	— (no instrument)
+SAT2	Breast	T2c	0.951 [0.924-0.980]	0.000985	↓	2	Inverse variance weighted	0.922 [0.811-1.048]	0.213	↓	concordant, not significant	0	—	—	—	—	— (no instrument)
+INTERVAL PARK7 was measured by two aptamers (PARK7.5016.61.2, two instruments, shown; PARK7.9845.33.3, one instrument, in Supplementary Table 14).																	

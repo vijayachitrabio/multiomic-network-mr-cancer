@@ -1,0 +1,10 @@
+Supplementary Table 12. MVMR feasibility assessment for the six nominal protein-metabolite paths							
+							
+pair	protein	metabolite	n_cis_instruments	n_protein_gws_snps	n_protein_gws_with_rsid	n_shared_gws	at_least_3_shared_gws_snps
+ABO__TG_by_PG__Breast	ABO	TG_by_PG	2	430	361	2	False
+PILRB__TG_by_PG__Breast	PILRB	TG_by_PG	2	629	581	0	False
+ADAM15__TG_by_PG__Breast	ADAM15	TG_by_PG	3	394	368	0	False
+PILRA__TG_by_PG__Breast	PILRA	TG_by_PG	2	333	311	0	False
+ABO__Total_P__Breast	ABO	Total_P	2	430	361	34	True
+FGL1__Total_P__Breast	FGL1	Total_P	4	846	787	0	False
+The last column counts shared genome-wide significant variants before assessing independence. The 34 shared variants for ABO–Total_P were at one LD region. None of the six paths met the criterion of three independent shared instruments.							

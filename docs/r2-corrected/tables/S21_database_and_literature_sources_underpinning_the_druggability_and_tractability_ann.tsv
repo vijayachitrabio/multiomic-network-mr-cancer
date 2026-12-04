@@ -1,0 +1,111 @@
+Supplementary Table 21. Database and literature sources underpinning the druggability and tractability annotation				
+				
+Gene	Source type	Database/paper	Link/DOI/PMID	Why included
+TLR1	Database	Open Targets (26.09)	ENSG00000174125	Tractability and clinical candidate records.
+TLR1	Database	UniProt (reviewed)	Q15399	Function, localization and DrugBank cross-references.
+TLR1	Database	ChEMBL 37	CHEMBL3714412	Target mapping and bioactivity records.
+TLR1	Database	ChEMBL 37	CHEMBL3885643	Target mapping and bioactivity records.
+TLR1	Literature	Cell-surface trafficking of TLR1 differs with the I602S variant (experimental)	doi:10.1074/jbc.M112.342717 (Hart & Tapping 2012)	Biological context cited in the Discussion.
+PARK7	Database	Open Targets (26.09)	ENSG00000116288	Tractability and clinical candidate records.
+PARK7	Database	UniProt (reviewed)	Q99497	Function, localization and DrugBank cross-references.
+PARK7	Database	ChEMBL 37	CHEMBL5169188	Target mapping and bioactivity records.
+PARK7	Database	ChEMBL 37	CHEMBL6066048	Target mapping and bioactivity records.
+PARK7	Database	DrugBank (via UniProt)	DB09130	Linked compound record.
+PARK7	Literature	DJ-1/PARK7 in redox regulation and cancer (review)	Olivo et al. (manuscript reference)	Biological context cited in the Discussion.
+DNPH1	Database	Open Targets (26.09)	ENSG00000112667	Tractability and clinical candidate records.
+DNPH1	Database	UniProt (reviewed)	O43598	Function, localization and DrugBank cross-references.
+DNPH1	Database	ChEMBL 37	CHEMBL3351218	Target mapping and bioactivity records.
+DNPH1	Literature	DNPH1 inhibition sensitises BRCA-deficient cells to PARP inhibitors (experimental)	Fugger et al. 2021 (manuscript reference)	Biological context cited in the Discussion.
+EFNA1	Database	Open Targets (26.09)	ENSG00000169242	Tractability and clinical candidate records.
+EFNA1	Database	UniProt (reviewed)	P20827	Function, localization and DrugBank cross-references.
+EFNA1	Database	ChEMBL 37	CHEMBL5291975	Target mapping and bioactivity records.
+EFNA1	Literature	Eph receptors and ephrins in cancer progression (review)	Pasquale 2024 (manuscript reference)	Biological context cited in the Discussion.
+CASP8	Database	Open Targets (26.09)	ENSG00000064012	Tractability and clinical candidate records.
+CASP8	Database	UniProt (reviewed)	Q14790	Function, localization and DrugBank cross-references.
+CASP8	Database	ChEMBL 37	CHEMBL3776	Target mapping and bioactivity records.
+CASP8	Database	ChEMBL 37	CHEMBL3831289	Target mapping and bioactivity records.
+CASP8	Database	DrugBank (via UniProt)	DB05103	Linked compound record.
+CASP8	Database	DrugBank (via UniProt)	DB12651	Linked compound record.
+CASP8	Database	DrugBank (via UniProt)	DB11752	Linked compound record.
+CASP8	Database	DrugBank (via UniProt)	DB12843	Linked compound record.
+CASP8	Database	DrugBank (via UniProt)	DB04297	Linked compound record.
+CD160	Database	Open Targets (26.09)	ENSG00000117281	Tractability and clinical candidate records.
+CD160	Database	UniProt (reviewed)	O95971	Function, localization and DrugBank cross-references.
+CD160	Database	ChEMBL 37		Target mapping and bioactivity records.
+SWAP70	Database	Open Targets (26.09)	ENSG00000133789	Tractability and clinical candidate records.
+SWAP70	Database	UniProt (reviewed)	Q9UH65	Function, localization and DrugBank cross-references.
+SWAP70	Database	ChEMBL 37		Target mapping and bioactivity records.
+MST1	Database	Open Targets (26.09)	ENSG00000173531	Tractability and clinical candidate records.
+MST1	Database	UniProt (reviewed)	P26927	Function, localization and DrugBank cross-references.
+MST1	Database	ChEMBL 37	CHEMBL6042	Target mapping and bioactivity records.
+MST1	Literature	MSP/RON signalling promotes breast cancer metastasis in models	Welm et al. 2007 (manuscript reference)	Biological context cited in the Discussion.
+ADA	Database	Open Targets (26.09)	ENSG00000196839	Tractability and clinical candidate records.
+ADA	Database	UniProt (reviewed)	P00813	Function, localization and DrugBank cross-references.
+ADA	Database	ChEMBL 37	CHEMBL1910	Target mapping and bioactivity records.
+ADA	Database	DrugBank (via UniProt)	DB07711	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB07783	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB07786	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB04218	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB07785	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB03015	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB02472	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00640	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00242	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00975	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB14598	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB14600	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00974	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB14712	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB05057	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB01073	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB03220	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB02616	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB02096	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB03572	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB02830	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB03370	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB04440	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB01280	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00552	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB03000	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00277	Linked compound record.
+ADA	Database	DrugBank (via UniProt)	DB00194	Linked compound record.
+LAYN	Database	Open Targets (26.09)	ENSG00000204381	Tractability and clinical candidate records.
+LAYN	Database	UniProt (reviewed)	Q6UX15	Function, localization and DrugBank cross-references.
+LAYN	Database	ChEMBL 37		Target mapping and bioactivity records.
+LAYN	Database	DrugBank (via UniProt)	DB08818	Linked compound record.
+ABO	Database	Open Targets (26.09)	ENSG00000175164	Tractability and clinical candidate records.
+ABO	Database	UniProt (reviewed)	P16442	Function, localization and DrugBank cross-references.
+ABO	Database	ChEMBL 37	CHEMBL2321639	Target mapping and bioactivity records.
+ABO	Database	DrugBank (via UniProt)	DB04141	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB03772	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB07357	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB07378	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB04681	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB04680	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB03501	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB04678	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB04679	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB07341	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB07633	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB03435	Linked compound record.
+ABO	Database	DrugBank (via UniProt)	DB02196	Linked compound record.
+ADAM15	Database	Open Targets (26.09)	ENSG00000143537	Tractability and clinical candidate records.
+ADAM15	Database	UniProt (reviewed)	Q13444	Function, localization and DrugBank cross-references.
+ADAM15	Database	ChEMBL 37	CHEMBL2331050	Target mapping and bioactivity records.
+FGL1	Database	Open Targets (26.09)	ENSG00000104760	Tractability and clinical candidate records.
+FGL1	Database	UniProt (reviewed)	Q08830	Function, localization and DrugBank cross-references.
+FGL1	Database	ChEMBL 37		Target mapping and bioactivity records.
+PILRA	Database	Open Targets (26.09)	ENSG00000085514	Tractability and clinical candidate records.
+PILRA	Database	UniProt (reviewed)	Q9UKJ1	Function, localization and DrugBank cross-references.
+PILRA	Database	ChEMBL 37		Target mapping and bioactivity records.
+PILRB	Database	Open Targets (26.09)	ENSG00000121716	Tractability and clinical candidate records.
+PILRB	Database	UniProt (reviewed)	Q9UKJ0	Function, localization and DrugBank cross-references.
+PILRB	Database	ChEMBL 37		Target mapping and bioactivity records.
+TREML2	Database	Open Targets (26.09)	ENSG00000112195	Tractability and clinical candidate records.
+TREML2	Database	UniProt (reviewed)	Q5T2D2	Function, localization and DrugBank cross-references.
+TREML2	Database	ChEMBL 37		Target mapping and bioactivity records.
+SAT2	Database	Open Targets (26.09)	ENSG00000141504	Tractability and clinical candidate records.
+SAT2	Database	UniProt (reviewed)	Q96F10	Function, localization and DrugBank cross-references.
+SAT2	Database	ChEMBL 37	CHEMBL3509592	Target mapping and bioactivity records.
+SAT2	Database	DrugBank (via UniProt)	DB00127	Linked compound record.

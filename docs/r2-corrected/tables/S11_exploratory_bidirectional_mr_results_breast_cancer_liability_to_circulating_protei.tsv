@@ -1,0 +1,30 @@
+Supplementary Table 11. Exploratory bidirectional MR results (breast cancer liability to circulating protein) for the 17 breast cancer MR-prioritized proteins, using exact GRCh38 position matching													
+													
+Panel A. Reverse MR on the continuous protein scale (5 estimable proteins)													
+id.exposure	id.outcome	outcome	exposure	method	nsnp	b	se	pval	protein	direction	beta_CI_lower	beta_CI_upper	
+Breast_overall_Zhang2020_GCST010098	FINNGEN_OLINK_CD160	CD160	Breast_cancer_liability	Wald ratio	1	-5.86115347330208	1.44912281753967	5.24076978825372e-05	CD160	breast_to_protein	-8.701434195679834	-3.020872750924327	
+Breast_overall_Zhang2020_GCST010098	FINNGEN_OLINK_ADAM15	ADAM15	Breast_cancer_liability	Wald ratio	1	-9.22708030208753	1.19419144876615	1.10427512844677e-14	ADAM15	breast_to_protein	-11.567695541669183	-6.886465062505875	
+Breast_overall_Zhang2020_GCST010098	FINNGEN_OLINK_EFNA1	EFNA1	Breast_cancer_liability	Wald ratio	1	-3.11155148716173	1.24434394123076	0.0123998589443569	EFNA1	breast_to_protein	-5.550465611974019	-0.6726373623494406	
+Breast_overall_Zhang2020_GCST010098	FINNGEN_OLINK_CASP8	CASP8	Breast_cancer_liability	Wald ratio	1	-3.55653758494085	1.00845662675343	0.0004207518075656	CASP8	breast_to_protein	-5.533112573377573	-1.579962596504127	
+Breast_overall_Zhang2020_GCST010098	FINNGEN_OLINK_TLR1	TLR1	Breast_cancer_liability	Wald ratio	1	11.3574614227122	1.72007010526385	4.031748820030069e-11	TLR1	breast_to_protein	7.986124016395054	14.728798829029346	
+The TLR1 reverse instrument is in strong LD with the forward instrument, so its reverse estimate reflects closely linked associations at the same locus and is not interpreted as independent evidence of reverse causation.													
+β and its 95% confidence limits are in transformed protein units per unit increase in the log odds of breast cancer.													
+Panel B. Bidirectional MR quality control (all 17 proteins tested)													
+protein	n_inst	n_matched	n_harm	mr_success	note								
+PARK7	0	0	0	False	no_gws_in_cis_window								
+CD160	1	1	1	True	ok								
+ADAM15	1	1	1	True	ok								
+EFNA1	1	1	1	True	ok								
+CASP8	1	1	1	True	ok								
+MST1	0	0	0	False	no_gws_in_cis_window								
+TLR1	1	1	1	True	ok								
+TREML2	0	0	0	False	no_gws_in_cis_window								
+DNPH1	0	0	0	False	no_gws_in_cis_window								
+PILRB	0	0	0	False	no_gws_in_cis_window								
+PILRA	0	0	0	False	no_gws_in_cis_window								
+FGL1	0	0	0	False	no_gws_in_cis_window								
+ABO	0	0	0	False	no_gws_in_cis_window								
+SWAP70	0	0	0	False	no_gws_in_cis_window								
+LAYN	0	0	0	False	no_gws_in_cis_window								
+SAT2	0	0	0	False	no_gws_in_cis_window								
+ADA	0	0	0	False	no_gws_in_cis_window								

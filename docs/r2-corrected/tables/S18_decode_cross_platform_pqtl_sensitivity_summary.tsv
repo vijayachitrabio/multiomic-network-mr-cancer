@@ -1,0 +1,8 @@
+Supplementary Table 18. deCODE cross-platform pQTL sensitivity summary								
+								
+protein	outcome	method	n_snps	beta	se	p_value	odds_ratio_95ci	interpretation
+TLR1	Breast	Wald ratio	1	0.355215071250902	0.0514637511805169	5.12e-12	1.426 (1.290-1.578)	Concordant, nominally significant
+PARK7	Breast	Wald ratio	1	-0.289842161241518	0.0609014286222612	1.94e-06	0.748 (0.664-0.843)	Concordant, nominally significant
+MST1	Breast	Wald ratio	1	0.020284472207679	0.0053948922104952	0.00017	1.020 (1.010-1.031)	Concordant, nominally significant
+ABO	Breast	—	0				—	Not estimable (no harmonisable deCODE instrument)
+ABO	Endometrial Cancer	Wald ratio	1	0.0477338113376653	0.0119394278885652	6.39e-05	1.049 (1.025-1.074)	Concordant, nominally significant; endometrial cancer cross-platform check

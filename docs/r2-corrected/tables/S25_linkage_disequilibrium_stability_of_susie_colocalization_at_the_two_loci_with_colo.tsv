@@ -1,0 +1,40 @@
+Supplementary Table 25. Linkage-disequilibrium stability of SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1)													
+													
+Panel A. Exact reproduction of the primary analysis													
+protein	n_variants_reproduction	n_variants_primary	PPH4_susie_reproduction	PPH4_susie_primary	absolute_difference								
+TLR1	3176	3176	0.9314	0.9314	0								
+EFNA1	1503	1503	0.7459	0.7459	0								
+													
+Panel B. Stability across linkage-disequilibrium specifications													
+faithful = the primary pipeline. no_palin = palindromic variants removed. eurboot1-3 = LD from three independent 80% subsamples of the European panel. no_regularise = primary pipeline without eigenvalue regularisation. eur_unrelated = unrelated European-ancestry founders only.													
+protein	config	n_ref_samples	n_variants	n_cs_pqtl	n_cs_gwas	PPH4_susie	note	PPH4_abf	PPH3_abf	primary_PPH4_susie			
+TLR1	faithful	633	3176	3	2	0.931398131427857	ok	0.9742	0.0258	0.9314			
+TLR1	no_palin	633	2879	3	2	0.933497449837746	ok	0.9742	0.0258	0.9314			
+TLR1	eurboot1	506	3154	3	2	0.932528351280961	ok	0.9742	0.0258	0.9314			
+TLR1	eurboot2	506	3168	3	2	0.932307596305755	ok	0.9742	0.0258	0.9314			
+TLR1	eurboot3	506	3175	3	2	0.944951580353863	ok	0.9742	0.0258	0.9314			
+TLR1	no_regularise	633	3176	3	2	0.931359573991534	ok	0.9742	0.0258	0.9314			
+TLR1	eur_unrelated	525	3184	3	2	0.93073608946263	ok	0.9742	0.0258	0.9314			
+EFNA1	faithful	633	1503	1	2	0.745902373724707	ok	0.0287	0.9712	0.7459			
+EFNA1	no_palin	633	1381	1	2	0.761066226404977	ok	0.0287	0.9712	0.7459			
+EFNA1	eurboot1	506	1501	1	2	0.727168301238247	ok	0.0287	0.9712	0.7459			
+EFNA1	eurboot2	506	1490	1	2	0.785633035104976	ok	0.0287	0.9712	0.7459			
+EFNA1	eurboot3	506	1489	1	2	0.739081706573593	ok	0.0287	0.9712	0.7459			
+EFNA1	no_regularise	633	1503	1	2	0.745962049875838	ok	0.0287	0.9712	0.7459			
+EFNA1	eur_unrelated	525	1500	1	1	1.33791362323797e-05	ok	0.0287	0.9712	0.7459			
+TLR1: 0.931-0.945 across specifications, every one above 0.80, and supported by coloc.abf (PPH4 = 0.974).													
+EFNA1: 0.000-0.786; below 0.80 under every specification and 0.00001 with unrelated European founders; coloc.abf assigned distinct variants (PPH3 = 0.971).													
+													
+Panel C. SuSiE refits with UK Biobank LD and dataset-specific LD references													
+protein	config	ld_specification	n_variants	n_cs_pqtl	n_cs_gwas	PPH4_susie	PPH4_susie_published	PPH4_abf_same_variants	s_gwas_ukb	s_gwas_1kgEUR	s_pqtl_ukb	s_pqtl_1kgEUR	s_pqtl_1kgFIN
+TLR1	ref_1kg	1000G EUR (n = 633) for both sides; same variant set as UK Biobank configurations	3034	3	2	0.931207463281597	0.931	0.974373520704643	0.0027098302276343	0.0251977423971883	0.0447296415308919	0.0929439229180676	0.214500533816791
+TLR1	A	UK Biobank LD for pQTL and GWAS	3034	2	1	0.95278916921174	0.931	0.974373520704643	0.0027098302276343	0.0251977423971883	0.0447296415308919	0.0929439229180676	0.214500533816791
+TLR1	B	1000G EUR (633) for pQTL; UK Biobank LD for GWAS	3034	3	1	0.938310098622522	0.931	0.974373520704643	0.0027098302276343	0.0251977423971883	0.0447296415308919	0.0929439229180676	0.214500533816791
+TLR1	C	1000G FIN (99) for pQTL; UK Biobank LD for GWAS	3034	2	1	0.955356805294394	0.931	0.974373520704643	0.0027098302276343	0.0251977423971883	0.0447296415308919	0.0929439229180676	0.214500533816791
+TLR1	A_nopal	As A, palindromic variants removed	2738	2	1	0.955994996370117	0.931	0.974373520704643	0.0027098302276343	0.0251977423971883	0.0447296415308919	0.0929439229180676	0.214500533816791
+EFNA1	ref_1kg	1000G EUR (n = 633) for both sides; same variant set as UK Biobank configurations	1379	1	2	0.722288708712611	0.746	0.0287482192736857	0.001049380870047	0.0236396551577005	0.0034846633230214	0.0222385744225051	0.19585727231713
+EFNA1	A	UK Biobank LD for pQTL and GWAS	1379	1	2	0.582268427180594	0.746	0.0287482192736857	0.001049380870047	0.0236396551577005	0.0034846633230214	0.0222385744225051	0.19585727231713
+EFNA1	B	1000G EUR (633) for pQTL; UK Biobank LD for GWAS	1379	1	2	0.573439696019662	0.746	0.0287482192736857	0.001049380870047	0.0236396551577005	0.0034846633230214	0.0222385744225051	0.19585727231713
+EFNA1	C	1000G FIN (99) for pQTL; UK Biobank LD for GWAS	1379	1	2	0.56537468561171	0.746	0.0287482192736857	0.001049380870047	0.0236396551577005	0.0034846633230214	0.0222385744225051	0.19585727231713
+EFNA1	A_nopal	As A, palindromic variants removed	1259	1	2	0.605843358657692	0.746	0.0287482192736857	0.001049380870047	0.0236396551577005	0.0034846633230214	0.0222385744225051	0.19585727231713
+TLR1: 0.931-0.956 across UK Biobank, European and Finnish combinations. EFNA1: 0.565-0.722 (primary 0.746).													

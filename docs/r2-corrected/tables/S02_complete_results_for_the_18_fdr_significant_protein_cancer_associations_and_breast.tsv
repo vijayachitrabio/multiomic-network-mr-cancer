@@ -1,0 +1,44 @@
+Supplementary Table 2. Complete results for the 18 FDR-significant protein-cancer associations and breast-only FDR sensitivity analysis																							
+																							
+Panel A. Complete results for the 18 FDR-significant protein-cancer associations																							
+protein	cancer	method	n_instruments	beta	se	pvalue	FDR	OR	OR_95CI_lower	OR_95CI_upper	F_stat	n_snp_reversed	steiger_direction_consistent	luminalA_OR	luminalA_pval	TNBC_OR	TNBC_pval	subtype_pattern	n_known_drugs	tractability_SM	tractability_AB	top_drug	top_drug_phase
+TLR1	Breast	Wald ratio	1	0.0722	0.0105	5.12e-12	3.23e-09	1.0749	1.0531	1.0971	58.1	0	True	1.0569	5.25e-05	1.0348	0.192	luminal-A only	0	Structure with Ligand	UniProt loc high conf	none	
+PARK7	Breast	Wald ratio	1	-0.0844	0.0177	1.94e-06	0.000245	0.9191	0.8877	0.9516	53.4	0	True	0.8975	3.92e-06	0.8549	0.000648	both	0	Structure with Ligand	UniProt loc med conf	none	
+DNPH1	Breast	Wald ratio	1	0.0606	0.014	1.51e-05	0.00119	1.0625	1.0337	1.0921	44.1	0	True	1.0585	0.00207	1.0991	0.00877	both	0	Structure with Ligand	none	none	
+ABO	Endometrial	Inverse variance weighted	2	0.0474	0.0103	4.38e-06	0.00269	1.0486	1.0276	1.07	1069.2	0	True					not applicable	0	none	none	none	
+EFNA1	Breast	Wald ratio	1	-0.0939	0.0172	4.39e-08	1.38e-05	0.9104	0.8802	0.9415	41.5	0	True	0.8996	2.2e-06	0.9949	0.905	luminal-A only	0	none	UniProt loc high conf	none	
+CASP8	Breast	Wald ratio	1	-0.0786	0.0152	2.22e-07	3.5e-05	0.9244	0.8973	0.9523	43.8	0	True	0.9573	0.029	0.8459	2.57e-05	both	2	Advanced Clinical	GO CC med conf	EMRICASAN	PHASE_2
+CD160	Breast	Wald ratio	1	-0.0675	0.016	2.4e-05	0.00152	0.9347	0.9059	0.9645	49	0	True	0.9422	0.00385	0.9212	0.0376	both	0	none	UniProt loc high conf	none	
+SWAP70	Breast	Wald ratio	1	-0.0668	0.0175	0.000136	0.00663	0.9353	0.9038	0.968	33.5	0	True	0.9274	0.00108	0.9319	0.111	luminal-A only	0	none	GO CC high conf	none	
+MST1	Breast	Wald ratio	1	0.0252	0.0067	0.00017	0.00766	1.0256	1.0122	1.0391	471.7	0	True	1.0247	0.00528	1.0542	0.00182	both	0	none	none	none	
+ADA	Breast	Inverse variance weighted	2	0.0435	0.0095	4.77e-06	0.000502	1.0444	1.0252	1.0641	57.3	0	True	1.0598	2.67e-06	1.0281	0.244	luminal-A only	2	Approved Drug	UniProt loc high conf	AUTOLOGOUS CD34+ ENRICHED CELL FRACTION THAT CONTAINS CD34+ CELLS TRANSDUCED WITH RETROVIRAL VECTOR THAT ENCODES FOR THE HUMAN ADA CDNA SEQUENCE	APPROVAL
+LAYN	Breast	Wald ratio	1	0.0645	0.0153	2.32e-05	0.00152	1.0667	1.0352	1.099	48.4	0	True	1.0875	2.88e-05	1.0619	0.119	luminal-A only	0	none	UniProt SigP or TMHMM	none	
+ABO	Breast	Wald ratio	1	0.0357	0.0068	1.57e-07	3.31e-05	1.0363	1.0226	1.0502	400	0	True	1.0399	9.33e-06	1.047	0.00629	both	0	none	none	none	
+ADAM15	Breast	Inverse variance weighted	2	-0.0331	0.0076	1.38e-05	0.00119	0.9674	0.9531	0.982	115.3	0	True	0.9587	2.75e-05	1.0264	0.173	luminal-A only	0	none	GO CC high conf	none	
+FGL1	Breast	Inverse variance weighted	3	-0.0283	0.0072	7.79e-05	0.00447	0.9721	0.9585	0.9858	115.6	0	True	0.9744	0.00967	1.0031	0.88	luminal-A only	0	none	UniProt loc high conf	none	
+PILRA	Breast	Inverse variance weighted	2	0.0178	0.005	0.000383	0.0161	1.018	1.008	1.028	381.3	0	True	1.0237	0.000411	1.0184	0.152	luminal-A only	0	Structure with Ligand	UniProt loc high conf	none	
+PILRB	Breast	Inverse variance weighted	2	0.0158	0.0042	0.000137	0.00663	1.016	1.0077	1.0243	724.4	0	True	1.0209	0.000167	1.02	0.0596	luminal-A only	0	none	GO CC high conf	none	
+TREML2	Breast	Wald ratio	1	0.0421	0.0124	0.000661	0.0261	1.043	1.018	1.0687	71.1	0	True	1.0471	0.00466	1.0731	0.0245	both	0	none	GO CC high conf	none	
+SAT2	Breast	Wald ratio	1	-0.0498	0.0151	0.000985	0.0366	0.9514	0.9236	0.98	40.5	0	True	0.9538	0.0167	0.9374	0.0862	luminal-A only	0	Structure with Ligand	none	none	
+Subtype columns: luminal A-like and triple-negative BCAC GWAS; descriptive (shared controls). Drug columns: Open Targets release 26.09.																							
+																							
+Panel B. Breast-only FDR sensitivity analysis																							
+exposure	outcome	method	nsnp	b	se	pval	fdr	breast_only_fdr_recomputed	global_fdr	or	or_lci95	or_uci95	passes_breast_fdr	passes_global_fdr									
+TLR1	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0722	0.0105	5.12e-12	3.23e-09	3.23e-09	9.35e-09	1.0749	1.0531	1.0971	True	True									
+EFNA1	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0939	0.0172	4.39e-08	1.38e-05	1.38e-05	4.01e-05	0.9104	0.8802	0.9415	True	True									
+ABO	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0357	0.0068	1.57e-07	3.31e-05	3.31e-05	9.57e-05	1.0363	1.0226	1.0502	True	True									
+CASP8	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0786	0.0152	2.22e-07	3.5e-05	3.5e-05	0.000101	0.9244	0.8973	0.9523	True	True									
+PARK7	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0844	0.0177	1.94e-06	0.000245	0.000245	0.00071	0.9191	0.8877	0.9516	True	True									
+ADA	Breast_overall_Zhang2020_GCST010098	Inverse variance weighted	2	0.0435	0.0095	4.77e-06	0.000502	0.000502	0.00125	1.0444	1.0252	1.0641	True	True									
+ADAM15	Breast_overall_Zhang2020_GCST010098	Inverse variance weighted	2	-0.0331	0.0076	1.38e-05	0.00119	0.00119	0.00306	0.9674	0.9531	0.982	True	True									
+DNPH1	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0606	0.014	1.51e-05	0.00119	0.00119	0.00306	1.0625	1.0337	1.0921	True	True									
+LAYN	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0645	0.0153	2.32e-05	0.00152	0.00152	0.00399	1.0667	1.0352	1.099	True	True									
+CD160	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0675	0.016	2.4e-05	0.00152	0.00152	0.00399	0.9347	0.9059	0.9645	True	True									
+FGL1	Breast_overall_Zhang2020_GCST010098	Inverse variance weighted	3	-0.0283	0.0072	7.79e-05	0.00447	0.00447	0.0119	0.9721	0.9585	0.9858	True	True									
+SWAP70	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0668	0.0175	0.000136	0.00663	0.00663	0.0178	0.9353	0.9038	0.968	True	True									
+PILRB	Breast_overall_Zhang2020_GCST010098	Inverse variance weighted	2	0.0158	0.0042	0.000137	0.00663	0.00663	0.0178	1.016	1.0077	1.0243	True	True									
+MST1	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0252	0.0067	0.00017	0.00766	0.00766	0.0207	1.0256	1.0122	1.0391	True	True									
+PILRA	Breast_overall_Zhang2020_GCST010098	Inverse variance weighted	2	0.0178	0.005	0.000383	0.0161	0.0161	0.0412	1.018	1.008	1.028	True	True									
+TREML2	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	0.0421	0.0124	0.000661	0.0261	0.0261	0.0671	1.043	1.018	1.0687	True	False									
+SAT2	Breast_overall_Zhang2020_GCST010098	Wald ratio	1	-0.0498	0.0151	0.000985	0.0366	0.0366	0.09	0.9514	0.9236	0.98	True	False									
+All 17 breast associations pass breast-only FDR; 15 also pass FDR pooled across breast, endometrial and ovarian primary estimates.																							

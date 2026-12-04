@@ -1,0 +1,20 @@
+Supplementary Table 20. Condensed druggability summary for the prioritized circulating protein candidates				
+				
+Gene	Main finding	Druggability category	Best evidence	Main caution
+TLR1	Breast cancer MR Risk (↑), Tier: T1; MAGMA Bonferroni	Small-molecule tractable (ligand-bound structure)	Open Targets SM: Structure with Ligand	Instrument tags the N248S coding variant; opposing Fenland aptamer associations at I602S.
+PARK7	Breast cancer MR Protective (↓), Tier: T1; MAGMA not Bonferroni	Small-molecule tractable (ligand-bound structure)	Open Targets SM: Structure with Ligand	Colocalization ABF-only and prior-sensitive.
+DNPH1	Breast cancer MR Risk (↑), Tier: T1; MAGMA not Bonferroni	Small-molecule tractable (ligand-bound structure)	Open Targets SM: Structure with Ligand	Colocalization ABF-only and prior-sensitive.
+EFNA1	Breast cancer MR Protective (↓), Tier: T2a‡; MAGMA Bonferroni	Indirect: secreted/GPI ligand; tractable node is the receptor EphA2	Open Targets SM: none	SuSiE-only, LD-sensitive colocalization; indel instrument not assessable for coding variation.
+CASP8	Breast cancer MR Protective (↓), Tier: T2a; MAGMA Bonferroni	Clinical-stage compounds (non-oncology indications)	EMRICASAN (Small molecule, PHASE_2; Hepatic fibrosis); NIVOCASAN (Small molecule, PHASE_2; fibrosis)	MR association without strong colocalization; secondary/annotation only.
+CD160	Breast cancer MR Protective (↓), Tier: T2a; MAGMA Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+SWAP70	Breast cancer MR Protective (↓), Tier: T2a; MAGMA Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+MST1	Breast cancer MR Risk (↑), Tier: T2b; MAGMA not Bonferroni	Indirect: secreted/GPI ligand; tractable node is the receptor RON (MST1R)	Open Targets SM: none	Instrument tags the G618V coding variant; moderate ABF support only.
+ADA	Breast cancer MR Risk (↑), Tier: T2b; MAGMA not Bonferroni	Clinical-stage compounds (non-oncology indications)	AUTOLOGOUS CD34+ ENRICHED CELL FRACTION THAT CONTAINS CD34+ CELLS TRANSDUCED WITH RETROVIRAL VECTOR THAT ENCODES FOR THE HUMAN ADA CDNA SEQUENCE (Unknown, APPROVAL; severe combined immunodeficiency); PENTOSTATIN (Small molecule, APPROVAL; anemia)	MR association without strong colocalization; secondary/annotation only.
+LAYN	Breast cancer MR Risk (↑), Tier: T2b; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+ABO	Breast cancer MR Risk (↑), Tier: T2c; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+ADAM15	Breast cancer MR Protective (↓), Tier: T2c; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+FGL1	Breast cancer MR Protective (↓), Tier: T2c; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+PILRA	Breast cancer MR Risk (↑), Tier: T2c; MAGMA not Bonferroni	Small-molecule tractable (ligand-bound structure)	Open Targets SM: Structure with Ligand	MR association without strong colocalization; secondary/annotation only.
+PILRB	Breast cancer MR Risk (↑), Tier: T2c; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+TREML2	Breast cancer MR Risk (↑), Tier: T2c; MAGMA not Bonferroni	Low direct tractability	Open Targets SM: none	MR association without strong colocalization; secondary/annotation only.
+SAT2	Breast cancer MR Protective (↓), Tier: T2c; MAGMA not Bonferroni	Small-molecule tractable (ligand-bound structure)	Open Targets SM: Structure with Ligand	MR association without strong colocalization; secondary/annotation only.

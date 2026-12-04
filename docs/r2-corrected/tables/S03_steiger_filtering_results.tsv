@@ -1,0 +1,169 @@
+Supplementary Table 3. Steiger filtering results																																																		
+																																																		
+Panel A. Steiger directionality results (full output)																																																		
+SNP	effect_allele.exposure	other_allele.exposure	effect_allele.outcome	other_allele.outcome	beta.exposure	beta.outcome	eaf.exposure	eaf.outcome	remove	palindromic	ambiguous	id.outcome	se.outcome	pval.outcome	outcome	mr_keep.outcome	pval_origin.outcome	protein	variant_id.exposure	chr.exposure	pos.exposure	se.exposure	pval.exposure	exposure	id.exposure	units.exposure	phenotype.col	data_source	mr_keep	pQTL_source	genome_build.exposure	cis_window_mb	N	samplesize.exposure	F_stat	clump_source	action	SNP_index	samplesize.outcome	units.outcome	ncase.outcome	ncontrol.outcome	prevalence.outcome	rsq.exposure	effective_n.exposure	rsq.outcome	effective_n.outcome	steiger_dir	steiger_pval	cancer
+11:111560889:C:T	T	C	T	C	0.402	0.0259440399708115	0.658	0.602496	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0061314354224127	2.32328e-05	Breast_overall_Zhang2020_GCST010098	True	reported	LAYN	chr11_111560889_C_T	11	111560889	0.0578	8.77e-12	LAYN	FINNGEN_OLINK_LAYN	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	48.37	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.072733435488	619	4.89971828313175e-05	122809.788900891	True	2.50848787626756e-11	Breast
+11:9753544:A:G	G	A	G	A	0.36	-0.0240607637917372	0.713	0.658036	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0063069521146162	0.000136206	Breast_overall_Zhang2020_GCST010098	True	reported	SWAP70	chr11_9753544_A_G	11	9753544	0.0622	1.13e-08	SWAP70	FINNGEN_OLINK_SWAP70	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	33.5	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.0530403552	619	3.95961694357428e-05	122809.788900891	True	1.60364670548193e-08	Breast
+17:7626584:A:G	A	G	A	G	-0.757	0.0377018435593031	0.059	0.0735409	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0114430696279924	0.000985157	Breast_overall_Zhang2020_GCST010098	True	reported	SAT2	chr17_7626584_G_A	17	7626584	0.119	3.93e-10	SAT2	FINNGEN_OLINK_SAT2	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	40.47	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.063630214862	619	2.94366979074978e-05	122809.788900891	True	4.14472080692103e-10	Breast
+1:145718303:C:T	T	C	T	C	-0.392	0.0264613897269017	0.46	0.459003	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0062651333771203	2.40435e-05	Breast_overall_Zhang2020_GCST010098	True	reported	CD160	chr1_145718303_C_T	1	145718303	0.056	6.79e-12	CD160	FINNGEN_OLINK_CD160	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	49	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.0763402752	619	5.28486911517813e-05	122809.788900891	True	7.76020608463119e-12	Breast
+1:155060832:A:G	A	G	A	G	0.969	-0.0306979932654406	0.138	0.161419	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0085324193840379	0.000320912	Breast_overall_Zhang2020_GCST010098	True	reported	ADAM15	chr1_155060832_G_A	1	155060832	0.0719	1.72e-36	ADAM15	FINNGEN_OLINK_ADAM15	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	181.63	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.223390089432	619	3.87725454726304e-05	122809.788900891	True	3.59765271621919e-36	Breast
+1:155062156:C:G	G	C	G	C	-0.495	0.0184739892683368	0.183	0.207888	False	True	False	Breast_overall_Zhang2020_GCST010098	0.0075060375524669	0.0138466	Breast_overall_Zhang2020_GCST010098	True	reported	ADAM15	chr1_155062156_C_G	1	155062156	0.0707	6.63e-12	ADAM15	FINNGEN_OLINK_ADAM15	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	49.02	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.07326786555	619	1.70825019185438e-05	122809.788900891	True	1.28553576660759e-11	Breast
+1:155158049:C:CA	CA	C	CA	C	-0.358	0.0336253602927513	0.452	0.400434	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0061420685786554	4.38504e-08	Breast_overall_Zhang2020_GCST010098	True	reported	EFNA1	chr1_155158049_C_CA	1	155158049	0.0556	2.58e-10	EFNA1	FINNGEN_OLINK_EFNA1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	41.46	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.063491420288	619	8.25063759072416e-05	122809.788900891	True	7.71710646155161e-10	Breast
+1:7978117:C:T	T	C	T	C	0.445	-0.0375635440969007	0.263	0.174371	False	False	False	Breast_overall_Zhang2020_GCST010098	0.007892825149445	1.9436e-06	Breast_overall_Zhang2020_GCST010098	True	reported	PARK7	chr1_7978117_C_T	1	7978117	0.0609	8.22e-13	PARK7	FINNGEN_OLINK_PARK7	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	53.39	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.07676676755	619	6.17428984388924e-05	122809.788900891	True	7.43613281242854e-12	Breast
+20:44604439:A:C	C	A	C	A	0.811	0.0393812137144305	0.0549	0.0661627	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0121796419952452	0.00122342	Breast_overall_Zhang2020_GCST010098	True	reported	ADA	chr20_44604439_A_C	20	44604439	0.12	3.45e-11	ADA	FINNGEN_OLINK_ADA	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	45.68	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.06825301045758	619	2.91253726289885e-05	122809.788900891	True	8.709958554304649e-11	Breast
+20:44626579:C:T	C	T	C	T	1.08	0.043308672275431	0.0436	0.0583971	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0132630274198834	0.00109322	Breast_overall_Zhang2020_GCST010098	True	reported	ADA	chr20_44626579_T_C	20	44626579	0.13	6.84e-16	ADA	FINNGEN_OLINK_ADA	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	69.02	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.097275520512	619	3.13484954466165e-05	122809.788900891	True	4.19238051457885e-15	Breast
+2:201284866:C:G	C	G	C	G	0.591	-0.0464479291071303	0.106	0.129627	False	True	False	Breast_overall_Zhang2020_GCST010098	0.0089666719216365	2.2181e-07	Breast_overall_Zhang2020_GCST010098	True	reported	CASP8	chr2_201284866_G_C	2	201284866	0.0893	7.66e-11	CASP8	FINNGEN_OLINK_CASP8	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	43.8	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.066198529368	619	7.3981472315609e-05	122809.788900891	True	2.91369087433006e-10	Breast
+3:49676792:C:T	C	T	C	T	-0.986	-0.0248809336099391	0.376	0.29784	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0066173747853935	0.000169954	Breast_overall_Zhang2020_GCST010098	True	reported	MST1	chr3_49676792_T_C	3	49676792	0.0454	4.82e-78	MST1	FINNGEN_OLINK_MST1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	471.67	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.456201028608	619	3.93510995913192e-05	122809.788900891	True	2.11433343777383e-90	Breast
+4:38797314:C:T	T	C	T	C	0.671	0.048451335718623	0.11	0.24817	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0070196556610225	5.11895e-12	Breast_overall_Zhang2020_GCST010098	True	reported	TLR1	chr4_38797314_C_T	4	38797314	0.088	9.68e-14	TLR1	FINNGEN_OLINK_TLR1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	58.14	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.0881571878	619	0.0001331202524647	122809.788900891	True	3.02415579559192e-13	Breast
+6:41198081:C:T	T	C	T	C	-0.765	-0.0322434076842037	0.1	0.130089	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0094692217519103	0.00066146	Breast_overall_Zhang2020_GCST010098	True	reported	TREML2	chr6_41198081_C_T	6	41198081	0.0907	2.39e-16	TREML2	FINNGEN_OLINK_TREML2	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	71.14	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.1053405	619	3.57604722374712e-05	122809.788900891	True	2.64103605772895e-16	Breast
+6:43222492:A:G	A	G	A	G	-0.717	-0.0434695542589917	0.0703	0.102467	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0100442426308525	1.50601e-05	Breast_overall_Zhang2020_GCST010098	True	reported	DNPH1	chr6_43222492_G_A	6	43222492	0.108	5.78e-11	DNPH1	FINNGEN_OLINK_DNPH1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	44.07	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.06719956518798	619	5.28206072252401e-05	122809.788900891	True	1.68368930402313e-10	Breast
+7:100295525:C:G	G	C	G	C	0.955	0.0156842762375422	0.737	0.740934	False	True	False	Breast_overall_Zhang2020_GCST010098	0.0070216015496259	0.0255016	Breast_overall_Zhang2020_GCST010098	True	reported	PILRA	chr7_100295525_C_G	7	100295525	0.0508	1.17e-62	PILRA	FINNGEN_OLINK_PILRA	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	353.41	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.35355743555	619	1.43527190934824e-05	122809.788900891	True	8.993896775345569e-64	Breast
+7:100334426:C:T	T	C	T	C	0.971	0.018433611778391	0.703	0.689302	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0066486726747942	0.00556232	Breast_overall_Zhang2020_GCST010098	True	reported	PILRA	chr7_100334426_C_T	7	100334426	0.048	3.84e-70	PILRA	FINNGEN_OLINK_PILRA	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	409.22	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.393713430462	619	2.21197784370008e-05	122809.788900891	True	1.67793026360892e-73	Breast
+7:100334426:C:T	T	C	T	C	1.13	0.018433611778391	0.703	0.689302	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0066486726747942	0.00556232	Breast_overall_Zhang2020_GCST010098	True	reported	PILRB	chr7_100334426_C_T	7	100334426	0.0418	2.55e-107	PILRB	FINNGEN_OLINK_PILRB	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	730.81	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.5332104558	619	2.21197784370008e-05	122809.788900891	True	6.168111743596939e-116	Breast
+7:100373690:C:T	C	T	C	T	1.12	0.0172311856395861	0.706	0.69462	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0065727261047342	0.00875131	Breast_overall_Zhang2020_GCST010098	True	reported	PILRB	chr7_100373690_T_C	7	100373690	0.0418	1.17e-105	PILRB	FINNGEN_OLINK_PILRB	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	717.93	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.5207365632	619	1.91439429862477e-05	122809.788900891	True	1.39805848607655e-111	Breast
+8:17813899:G:T	T	G	T	G	-1.66	0.0354469068998395	0.0194	0.00840527	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0341856653334911	0.299785	Breast_overall_Zhang2020_GCST010098	True	reported	FGL1	chr8_17813899_G_T	8	17813899	0.188	1.5e-17	FGL1	FINNGEN_OLINK_FGL1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	77.97	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.104843084768	619	3.18319097455873e-06	122809.788900891	True	1.32464825731067e-16	Breast
+8:17892691:C:T	C	T	C	T	0.762	-0.0247137310825833	0.613	0.610912	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0062285854119711	7.25416e-05	Breast_overall_Zhang2020_GCST010098	True	reported	FGL1	chr8_17892691_T_C	8	17892691	0.0494	1.17e-45	FGL1	FINNGEN_OLINK_FGL1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	237.93	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.275493513528	619	4.41271085320228e-05	122809.788900891	True	3.35770367136293e-46	Breast
+8:17906167:C:T	T	C	T	C	-0.866	0.006261260261437	0.0323	0.0282715	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0187003441697845	0.73776	Breast_overall_Zhang2020_GCST010098	True	reported	FGL1	chr8_17906167_C_T	8	17906167	0.156	3.84e-08	FGL1	FINNGEN_OLINK_FGL1	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	30.82	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.04688231440952	619	3.273698443623e-07	122809.788900891	True	5.55441937835516e-08	Breast
+9:133263362:G:GCGCCCACCACTA	G	GCGCCCACCACTA	G	GCGCCCACCACTA	1.12	0.0399556395134807	0.191	0.201605	False	False	False	Breast_overall_Zhang2020_GCST010098	0.0076193510744173	1.57159e-07	Breast_overall_Zhang2020_GCST010098	True	reported	ABO	chr9_133263362_GCGCCCACCACTA_G	9	133263362	0.056	1.13e-68	ABO	FINNGEN_OLINK_ABO	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	400	FinnGen_autoreporting_grouped_GWS_leads	2	1	247173	log odds	133384	113789	0.539638229094602	0.3876572672	619	7.81021282535613e-05	122809.788900891	True	3.70735383145087e-71	Breast
+9:133261703:A:G	G	A	G	A	-1.23	-0.0639108	0.587	0.65007925	False	False	False	Endometrial_GCST006464	0.0159857	6.38811e-05	Endometrial_GCST006464	True	reported	ABO	chr9_133261703_A_G	9	133261703	0.0295	7.39e-182	ABO	FINNGEN_OLINK_ABO	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	1738.47	FinnGen_autoreporting_grouped_GWS_leads	2	1	121885	log odds	12906	108979	0.105886696476187	0.7335477198	619	0.0002823471305111	23078.8525905567	True	3.41905319535236e-210	Endometrial
+9:133263362:G:GCGCCCACCACTA	G	GCGCCCACCACTA	G	GCGCCCACCACTA	1.12	0.0444483	0.191	0.196626125	False	False	False	Endometrial_GCST006464	0.0190687	0.0197557	Endometrial_GCST006464	True	reported	ABO	chr9_133263362_GCGCCCACCACTA_G	9	133263362	0.056	1.13e-68	ABO	FINNGEN_OLINK_ABO	SD	phenotype	FinnGen_R10_Olink_autoreporting_group_report	True	FinnGen_R10_Olink	GRCh38	1	619	619	400	FinnGen_autoreporting_grouped_GWS_leads	2	1	121885	log odds	12906	108979	0.105886696476187	0.3876572672	619	9.48526675740081e-05	23078.8525905567	True	1.59224614203623e-69	Endometrial
+																																																		
+Panel B. Steiger comparison summary																																																		
+protein	cancer	b_full	se_full	pval_full	or_full	nsnp_full	b_filt	se_filt	pval_filt	or_filt	nsnp_filt	n_snp_rev	direction_consistent	or_change																																				
+TLR1	Breast	0.0722	0.01046	5.12e-12	1.0749	1	0.0722	0.01046	5.12e-12	1.0749	1	0	True	0																																				
+EFNA1	Breast	-0.0939	0.01716	4.39e-08	0.9104	1	-0.0939	0.01716	4.39e-08	0.9104	1	0	True	0																																				
+ABO	Breast	0.0357	0.0068	1.57e-07	1.0363	1	0.0357	0.0068	1.57e-07	1.0363	1	0	True	0																																				
+CASP8	Breast	-0.0786	0.01517	2.22e-07	0.9244	1	-0.0786	0.01517	2.22e-07	0.9244	1	0	True	0																																				
+PARK7	Breast	-0.0844	0.01774	1.94e-06	0.9191	1	-0.0844	0.01774	1.94e-06	0.9191	1	0	True	0																																				
+ADA	Breast	0.0435	0.00951	4.77e-06	1.0444	2	0.0435	0.00951	4.77e-06	1.0444	2	0	True	0																																				
+ADAM15	Breast	-0.0331	0.00761	1.38e-05	0.9674	2	-0.0331	0.00761	1.38e-05	0.9674	2	0	True	0																																				
+DNPH1	Breast	0.0606	0.01401	1.51e-05	1.0625	1	0.0606	0.01401	1.51e-05	1.0625	1	0	True	0																																				
+LAYN	Breast	0.0645	0.01525	2.32e-05	1.0667	1	0.0645	0.01525	2.32e-05	1.0667	1	0	True	0																																				
+CD160	Breast	-0.0675	0.01598	2.4e-05	0.9347	1	-0.0675	0.01598	2.4e-05	0.9347	1	0	True	0																																				
+FGL1	Breast	-0.0283	0.00717	7.79e-05	0.9721	3	-0.0283	0.00717	7.79e-05	0.9721	3	0	True	0																																				
+SWAP70	Breast	-0.0668	0.01752	0.000136	0.9353	1	-0.0668	0.01752	0.000136	0.9353	1	0	True	0																																				
+PILRB	Breast	0.0158	0.00416	0.000137	1.016	2	0.0158	0.00416	0.000137	1.016	2	0	True	0																																				
+MST1	Breast	0.0252	0.00671	0.00017	1.0256	1	0.0252	0.00671	0.00017	1.0256	1	0	True	0																																				
+PILRA	Breast	0.0178	0.00501	0.000383	1.018	2	0.0178	0.00501	0.000383	1.018	2	0	True	0																																				
+TREML2	Breast	0.0421	0.01238	0.000661	1.043	1	0.0421	0.01238	0.000661	1.043	1	0	True	0																																				
+SAT2	Breast	-0.0498	0.01512	0.000985	0.9514	1	-0.0498	0.01512	0.000985	0.9514	1	0	True	0																																				
+ABO	Endometrial	0.0474	0.01033	4.38e-06	1.0486	2	0.0474	0.01033	4.38e-06	1.0486	2	0	True	0																																				
+																																																		
+Panel C. Liability-scale Steiger directionality across population prevalences of 0.02, 0.05, 0.10, 0.13 and 0.15																																																		
+protein	snp	prevalence	r2_protein	r2_cancer_liability	forward																																													
+LAYN	11:111560889:C:T	0.02	0.0726995520468853	4.9130476165883e-05	True																																													
+SWAP70	11:9753544:A:G	0.02	0.0514965329561838	3.94383530794611e-05	True																																													
+SAT2	17:7626584:A:G	0.02	0.0615494352221272	2.89447043142343e-05	True																																													
+CD160	1:145718303:C:T	0.02	0.0735735735735736	5.27866356750805e-05	True																																													
+ADAM15	1:155060832:A:G	0.02	0.227427854859552	3.91903547753432e-05	True																																													
+ADAM15	1:155062156:C:G	0.02	0.0736011206991304	1.69864838361908e-05	True																																													
+EFNA1	1:155158049:C:CA	0.02	0.0629633577271393	8.22133642065597e-05	True																																													
+PARK7	1:7978117:C:T	0.02	0.0796445159485041	6.25250464867753e-05	True																																													
+ADA	20:44604439:A:C	0.02	0.0689252871437223	2.86082462671883e-05	True																																													
+ADA	20:44626579:C:T	0.02	0.10060636380103	3.07256197072732e-05	True																																													
+CASP8	2:201284866:C:G	0.02	0.0662829984863218	7.53008253587443e-05	True																																													
+MST1	3:49676792:C:T	0.02	0.433255607260634	3.95554971994843e-05	True																																													
+TLR1	4:38797314:C:T	0.02	0.086116318359601	0.0001314184619622	True																																													
+TREML2	6:41198081:C:T	0.02	0.103378938461763	3.62029902310628e-05	True																																													
+DNPH1	6:43222492:A:G	0.02	0.0666714910831943	5.37678789643339e-05	True																																													
+PILRA	7:100295525:C:G	0.02	0.364186530141351	1.4408918671145e-05	True																																													
+PILRA	7:100334426:C:T	0.02	0.398763919440334	2.21995816585162e-05	True																																													
+PILRB	7:100334426:C:T	0.02	0.542220252354885	2.21995816585162e-05	True																																													
+PILRB	7:100373690:C:T	0.02	0.53780427035455	1.92103574234407e-05	True																																													
+FGL1	8:17813899:G:T	0.02	0.112185687913714	3.12563714688502e-06	True																																													
+FGL1	8:17892691:C:T	0.02	0.278306650288688	4.399970758254e-05	True																																													
+FGL1	8:17906167:C:T	0.02	0.0475701396259169	3.26365172156556e-07	True																																													
+ABO	9:133263362:G:GCGCCCACCACTA	0.02	0.393313667649951	7.7130009154765e-05	True																																													
+LAYN	11:111560889:C:T	0.05	0.0726995520468853	4.91228968721655e-05	True																																													
+SWAP70	11:9753544:A:G	0.05	0.0514965329561838	3.944753993241e-05	True																																													
+SAT2	17:7626584:A:G	0.05	0.0615494352221272	2.89731500961382e-05	True																																													
+CD160	1:145718303:C:T	0.05	0.0735735735735736	5.27903532360164e-05	True																																													
+ADAM15	1:155060832:A:G	0.05	0.227427854859552	3.916630638616e-05	True																																													
+ADAM15	1:155062156:C:G	0.05	0.0736011206991304	1.69920412869383e-05	True																																													
+EFNA1	1:155158049:C:CA	0.05	0.0629633577271393	8.22306092715077e-05	True																																													
+PARK7	1:7978117:C:T	0.05	0.0796445159485041	6.24800757396629e-05	True																																													
+ADA	20:44604439:A:C	0.05	0.0689252871437223	2.86381421401094e-05	True																																													
+ADA	20:44626579:C:T	0.05	0.10060636380103	3.07616272148502e-05	True																																													
+CASP8	2:201284866:C:G	0.05	0.0662829984863218	7.52249210848558e-05	True																																													
+MST1	3:49676792:C:T	0.05	0.433255607260634	3.9543771708504e-05	True																																													
+TLR1	4:38797314:C:T	0.05	0.086116318359601	0.0001315175652915	True																																													
+TREML2	6:41198081:C:T	0.05	0.103378938461763	3.61775044921455e-05	True																																													
+DNPH1	6:43222492:A:G	0.05	0.0666714910831943	5.3713325835768e-05	True																																													
+PILRA	7:100295525:C:G	0.05	0.364186530141351	1.44056840919029e-05	True																																													
+PILRA	7:100334426:C:T	0.05	0.398763919440334	2.21949980784113e-05	True																																													
+PILRB	7:100334426:C:T	0.05	0.542220252354885	2.21949980784113e-05	True																																													
+PILRB	7:100373690:C:T	0.05	0.53780427035455	1.92065408752207e-05	True																																													
+FGL1	8:17813899:G:T	0.05	0.112185687913714	3.12896101053162e-06	True																																													
+FGL1	8:17892691:C:T	0.05	0.278306650288688	4.40071568133482e-05	True																																													
+FGL1	8:17906167:C:T	0.05	0.0475701396259169	3.26423179546524e-07	True																																													
+ABO	9:133263362:G:GCGCCCACCACTA	0.05	0.393313667649951	7.71864262327129e-05	True																																													
+LAYN	11:111560889:C:T	0.1	0.0726995520468853	4.91102331119504e-05	True																																													
+SWAP70	11:9753544:A:G	0.1	0.0514965329561838	3.94628307336122e-05	True																																													
+SAT2	17:7626584:A:G	0.1	0.0615494352221272	2.90205483558101e-05	True																																													
+CD160	1:145718303:C:T	0.1	0.0735735735735736	5.27965124241163e-05	True																																													
+ADAM15	1:155060832:A:G	0.1	0.227427854859552	3.91262059197922e-05	True																																													
+ADAM15	1:155062156:C:G	0.1	0.0736011206991304	1.70012998682498e-05	True																																													
+EFNA1	1:155158049:C:CA	0.1	0.0629633577271393	8.22592615171123e-05	True																																													
+PARK7	1:7978117:C:T	0.1	0.0796445159485041	6.24050742294829e-05	True																																													
+ADA	20:44604439:A:C	0.1	0.0689252871437223	2.86879574608805e-05	True																																													
+ADA	20:44626579:C:T	0.1	0.10060636380103	3.08216268339186e-05	True																																													
+CASP8	2:201284866:C:G	0.1	0.0662829984863218	7.50983417332353e-05	True																																													
+MST1	3:49676792:C:T	0.1	0.433255607260634	3.952420883051e-05	True																																													
+TLR1	4:38797314:C:T	0.1	0.086116318359601	0.0001316825047495	True																																													
+TREML2	6:41198081:C:T	0.1	0.103378938461763	3.61350113990354e-05	True																																													
+DNPH1	6:43222492:A:G	0.1	0.0666714910831943	5.36223671346246e-05	True																																													
+PILRA	7:100295525:C:G	0.1	0.364186530141351	1.44002904140451e-05	True																																													
+PILRA	7:100334426:C:T	0.1	0.398763919440334	2.21873523360712e-05	True																																													
+PILRB	7:100334426:C:T	0.1	0.542220252354885	2.21873523360712e-05	True																																													
+PILRB	7:100373690:C:T	0.1	0.53780427035455	1.92001751357286e-05	True																																													
+FGL1	8:17813899:G:T	0.1	0.112185687913714	3.13450065030664e-06	True																																													
+FGL1	8:17892691:C:T	0.1	0.278306650288688	4.40195465849539e-05	True																																													
+FGL1	8:17906167:C:T	0.1	0.0475701396259169	3.26519857120387e-07	True																																													
+ABO	9:133263362:G:GCGCCCACCACTA	0.1	0.393313667649951	7.72803745697315e-05	True																																													
+LAYN	11:111560889:C:T	0.13	0.0726995520468853	4.91026158934086e-05	True																																													
+SWAP70	11:9753544:A:G	0.13	0.0514965329561838	3.94719928421068e-05	True																																													
+SAT2	17:7626584:A:G	0.13	0.0615494352221272	2.90489804855139e-05	True																																													
+CD160	1:145718303:C:T	0.13	0.0735735735735736	5.28001858889009e-05	True																																													
+ADAM15	1:155060832:A:G	0.13	0.227427854859552	3.9102133749332e-05	True																																													
+ADAM15	1:155062156:C:G	0.13	0.0736011206991304	1.70068527150761e-05	True																																													
+EFNA1	1:155158049:C:CA	0.13	0.0629633577271393	8.22763991468964e-05	True																																													
+PARK7	1:7978117:C:T	0.13	0.0796445159485041	6.23600431643693e-05	True																																													
+ADA	20:44604439:A:C	0.13	0.0689252871437223	2.87178399728861e-05	True																																													
+ADA	20:44626579:C:T	0.13	0.10060636380103	3.08576188692256e-05	True																																													
+CASP8	2:201284866:C:G	0.13	0.0662829984863218	7.50223507851549e-05	True																																													
+MST1	3:49676792:C:T	0.13	0.433255607260634	3.95124588678965e-05	True																																													
+TLR1	4:38797314:C:T	0.13	0.086116318359601	0.0001317813287699	True																																													
+TREML2	6:41198081:C:T	0.13	0.103378938461763	3.61095054262186e-05	True																																													
+DNPH1	6:43222492:A:G	0.13	0.0666714910831943	5.35677698218096e-05	True																																													
+PILRA	7:100295525:C:G	0.13	0.364186530141351	1.4397052579858e-05	True																																													
+PILRA	7:100334426:C:T	0.13	0.398763919440334	2.21827610253678e-05	True																																													
+PILRB	7:100334426:C:T	0.13	0.542220252354885	2.21827610253678e-05	True																																													
+PILRB	7:100373690:C:T	0.13	0.53780427035455	1.9196352796558e-05	True																																													
+FGL1	8:17813899:G:T	0.13	0.112185687913714	3.13782435439007e-06	True																																													
+FGL1	8:17892691:C:T	0.13	0.278306650288688	4.40269650800733e-05	True																																													
+FGL1	8:17906167:C:T	0.13	0.0475701396259169	3.26577862819053e-07	True																																													
+ABO	9:133263362:G:GCGCCCACCACTA	0.13	0.393313667649951	7.73366954962259e-05	True																																													
+LAYN	11:111560889:C:T	0.15	0.0726995520468853	4.90975298467084e-05	True																																													
+SWAP70	11:9753544:A:G	0.15	0.0514965329561838	3.94780957593424e-05	True																																													
+SAT2	17:7626584:A:G	0.15	0.0615494352221272	2.90679323944423e-05	True																																													
+CD160	1:145718303:C:T	0.15	0.0735735735735736	5.28026256787261e-05	True																																													
+ADAM15	1:155060832:A:G	0.15	0.227427854859552	3.90860806812579e-05	True																																													
+ADAM15	1:155062156:C:G	0.15	0.0736011206991304	1.70105536538102e-05	True																																													
+EFNA1	1:155158049:C:CA	0.15	0.0629633577271393	8.22878018510973e-05	True																																													
+PARK7	1:7978117:C:T	0.15	0.0796445159485041	6.23300098880374e-05	True																																													
+ADA	20:44604439:A:C	0.15	0.0689252871437223	2.87377588640333e-05	True																																													
+ADA	20:44626579:C:T	0.15	0.10060636380103	3.08816103360418e-05	True																																													
+CASP8	2:201284866:C:G	0.15	0.0662829984863218	7.49716720959639e-05	True																																													
+MST1	3:49676792:C:T	0.15	0.433255607260634	3.950462046123e-05	True																																													
+TLR1	4:38797314:C:T	0.15	0.086116318359601	0.0001318471532609	True																																													
+TREML2	6:41198081:C:T	0.15	0.103378938461763	3.6092497228944e-05	True																																													
+DNPH1	6:43222492:A:G	0.15	0.0666714910831943	5.35313624082092e-05	True																																													
+PILRA	7:100295525:C:G	0.15	0.364186530141351	1.43948933456196e-05	True																																													
+PILRA	7:100334426:C:T	0.15	0.398763919440334	2.21796985410241e-05	True																																													
+PILRB	7:100334426:C:T	0.15	0.542220252354885	2.21796985410241e-05	True																																													
+PILRB	7:100373690:C:T	0.15	0.53780427035455	1.91938033639963e-05	True																																													
+FGL1	8:17813899:G:T	0.15	0.112185687913714	3.14004012387002e-06	True																																													
+FGL1	8:17892691:C:T	0.15	0.278306650288688	4.40319043402183e-05	True																																													
+FGL1	8:17906167:C:T	0.15	0.0475701396259169	3.26616532932476e-07	True																																													
+ABO	9:133263362:G:GCGCCCACCACTA	0.15	0.393313667649951	7.73742227490143e-05	True																																													
+For breast cancer, the forward direction was supported for all 23 evaluated instruments at each of the five prevalence values. Endometrial ABO is reported in Panels A–B.																																																		

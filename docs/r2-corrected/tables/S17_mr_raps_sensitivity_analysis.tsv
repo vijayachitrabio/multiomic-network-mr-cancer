@@ -1,0 +1,9 @@
+Supplementary Table 17. MR-RAPS sensitivity analysis															
+															
+protein	cancer	n_snps	snps	IVW_OR	IVW_pvalue	RAPS_method	RAPS_beta	RAPS_SE	RAPS_OR	RAPS_OR_95lo	RAPS_OR_95hi	RAPS_pvalue	tau2	pleiotropy_flag	direction_consistent_with_IVW
+ADAM15	Breast	2	1:155060832:A:G; 1:155062156:C:G	0.9674	1.38e-05	huber_overdispersed	-0.0331	0.0081	0.9674	0.9521	0.983	4.76e-05	0	none	YES
+ADA	Breast	2	20:44604439:A:C; 20:44626579:C:T	1.0444	4.77e-06	huber_overdispersed	0.0435	0.0106	1.0445	1.023	1.0665	4.16e-05	0	none	YES
+PILRA	Breast	2	7:100295525:C:G; 7:100334426:C:T	1.018	0.000383	huber_overdispersed	0.0178	0.0052	1.018	1.0077	1.0284	0.000597	0	none	YES
+PILRB	Breast	2	7:100334426:C:T; 7:100373690:C:T	1.016	0.000137	huber_overdispersed	0.0158	0.0043	1.016	1.0075	1.0245	0.000216	0	none	YES
+FGL1	Breast	3	8:17813899:G:T; 8:17892691:C:T; 8:17906167:C:T	0.9721	7.79e-05	huber_overdispersed	-0.0284	0.0076	0.972	0.9577	0.9865	0.000173	0	none	YES
+ABO	Endometrial	2	9:133261703:A:G; 9:133263362:G:GCGCCCACCACTA	1.0486	4.38e-06	huber_overdispersed	0.0475	0.0107	1.0486	1.027	1.0708	8.35e-06	0	none	YES

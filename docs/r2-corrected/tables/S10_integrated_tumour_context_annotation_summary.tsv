@@ -1,0 +1,160 @@
+Supplementary Table 10. Integrated tumour-context annotation summary								
+								
+Panel A. TCGA-BRCA tumour versus adjacent normal expression (Wilcoxon rank-sum, Benjamini-Hochberg)								
+protein	xena_label	n_tumour	n_normal	median_tumour	median_normal	diff_median	p_wilcoxon	q_BH
+TLR1	TLR1	1097	114	7.4287	8.04375	-0.61505	1.87e-12	3.11e-12
+PARK7	PARK7	1097	114	11.8981	11.64275	0.25535	3.37e-08	4.22e-08
+DNPH1	C6orf108	1097	114	8.5167	7.609	0.9077	3.72e-19	9.3e-19
+MST1	MST1	1097	114	5.8108	6.0121	-0.2013	0.498	0.498
+EFNA1	EFNA1	1097	114	11.2392	10.37085	0.86835	1.94e-28	9.72e-28
+								
+Panel B. TCGA-BRCA immune-signature correlations (Spearman)								
+gene	signature	n	rho	p	fdr			
+TLR1	B_cell	1097	0.38682	1.79e-40	7.36e-40			
+TLR1	CD8_T	1097	0.46056	1.07e-58	5.33e-58			
+TLR1	Cytotoxic	1097	0.44359	4.3e-54	2.06e-53			
+TLR1	Dendritic	1097	0.52495	1.02e-78	5.89e-78			
+TLR1	Immune_Checkpoint	1097	0.57605	5.56e-98	4.71e-97			
+TLR1	M1_Macrophage	1097	0.66843	6.13e-143	8.03e-142			
+TLR1	M2_Macrophage	1097	0.61627	1.02e-115	1.05e-114			
+TLR1	Macrophage	1097	0.66636	9.32e-142	1.12e-140			
+TLR1	Treg	1097	0.56755	1.54e-94	1.23e-93			
+PARK7	B_cell	1097	-0.02429	0.422	0.46			
+PARK7	CD8_T	1097	-0.02373	0.432	0.465			
+PARK7	Cytotoxic	1097	0.00703	0.816	0.833			
+PARK7	Dendritic	1097	-0.05148	0.0884	0.108			
+PARK7	Immune_Checkpoint	1097	-0.11281	0.000181	0.000277			
+PARK7	M1_Macrophage	1097	-0.13255	1.06e-05	1.68e-05			
+PARK7	M2_Macrophage	1097	-0.15684	1.78e-07	3.1e-07			
+PARK7	Macrophage	1097	-0.16281	5.88e-08	1.07e-07			
+PARK7	Treg	1097	-0.1961	5.71e-11	1.13e-10			
+DNPH1	B_cell	1097	0.12779	2.18e-05	6.55e-05			
+DNPH1	CD8_T	1097	0.18103	1.55e-09	6.98e-09			
+DNPH1	Cytotoxic	1097	0.1923	1.35e-10	1.21e-09			
+DNPH1	Dendritic	1097	0.07624	0.0115	0.0208			
+DNPH1	Immune_Checkpoint	1097	0.09633	0.0014	0.00315			
+DNPH1	M1_Macrophage	1097	0.03062	0.311	0.35			
+DNPH1	M2_Macrophage	1097	-0.0501	0.0972	0.125			
+DNPH1	Macrophage	1097	-0.07277	0.0159	0.0239			
+DNPH1	Treg	1097	-0.00834	0.783	0.783			
+MST1	B_cell	1097	-0.02993	0.322	0.359			
+MST1	CD8_T	1097	-0.13288	1.01e-05	1.61e-05			
+MST1	Cytotoxic	1097	-0.13686	5.38e-06	8.81e-06			
+MST1	Dendritic	1097	-0.05017	0.0967	0.116			
+MST1	Immune_Checkpoint	1097	-0.19496	7.4e-11	1.44e-10			
+MST1	M1_Macrophage	1097	-0.24369	2.71e-16	7.22e-16			
+MST1	M2_Macrophage	1097	-0.2076	3.82e-12	7.74e-12			
+MST1	Macrophage	1097	-0.24321	3.11e-16	8.14e-16			
+MST1	Treg	1097	-0.25298	1.77e-17	5e-17			
+EFNA1	B_cell	1097	-0.05799	0.0549	0.0699			
+EFNA1	CD8_T	1097	-0.07479	0.0132	0.0176			
+EFNA1	Cytotoxic	1097	-0.07056	0.0194	0.0254			
+EFNA1	Dendritic	1097	-0.06461	0.0324	0.0416			
+EFNA1	Immune_Checkpoint	1097	-0.14107	2.72e-06	4.56e-06			
+EFNA1	M1_Macrophage	1097	-0.07104	0.0186	0.0246			
+EFNA1	M2_Macrophage	1097	-0.23362	4.6e-15	1.1e-14			
+EFNA1	Macrophage	1097	-0.22342	7.08e-14	1.59e-13			
+EFNA1	Treg	1097	-0.15681	1.79e-07	3.1e-07			
+								
+Panel C. CPTAC-BRCA protein-immune correlations (Spearman; xCell and CIBERSORT)								
+gene	immune_source	immune_feature	n	rho	p	fdr		
+MST1	xcell	StromaScore	121	0.55896	2.68e-11	9.65e-10		
+PARK7	cibersort	Macrophages M0	121	-0.41823	1.81e-06	5.79e-05		
+EFNA1	xcell	Macrophages M1	121	-0.36672	3.52e-05	0.000633		
+PARK7	xcell	Macrophages M1	121	-0.34943	8.55e-05	0.00103		
+EFNA1	xcell	Macrophages	121	-0.31903	0.000362	0.00325		
+EFNA1	xcell	ImmuneScore	121	-0.31191	0.000496	0.00357		
+PARK7	xcell	B-cells	121	-0.27848	0.00198	0.0102		
+EFNA1	xcell	B-cells	121	-0.27842	0.00199	0.0102		
+MST1	xcell	B-cells	121	-0.2552	0.00473	0.0201		
+PARK7	xcell	ImmuneScore	121	-0.25353	0.00502	0.0201		
+PARK7	xcell	Macrophages	121	-0.24828	0.00603	0.0217		
+PARK7	cibersort	Macrophages M1	121	-0.27671	0.00212	0.034		
+PARK7	xcell	StromaScore	121	0.227	0.0123	0.0402		
+EFNA1	xcell	CD8+ T-cells	121	-0.2169	0.0169	0.0506		
+MST1	xcell	MicroenvironmentScore	121	0.21296	0.019	0.0527		
+PARK7	cibersort	T cells regulatory (Tregs)	121	-0.23119	0.0107	0.0822		
+DNPH1	cibersort	Macrophages M2	121	-0.22981	0.0112	0.0822		
+EFNA1	cibersort	T cells CD8	121	-0.22559	0.0128	0.0822		
+EFNA1	xcell	MicroenvironmentScore	121	-0.18792	0.039	0.1		
+EFNA1	xcell	Tregs	121	-0.17905	0.0494	0.119		
+MST1	cibersort	Macrophages M2	121	0.2072	0.0226	0.12		
+MST1	xcell	Macrophages M2	121	0.17114	0.0605	0.136		
+PARK7	xcell	CD8+ T-cells	121	-0.16533	0.07	0.148		
+EFNA1	xcell	StromaScore	121	0.15922	0.0811	0.162		
+DNPH1	xcell	Macrophages M2	121	-0.1519	0.0963	0.182		
+EFNA1	cibersort	Dendritic cells activated	121	0.17287	0.0579	0.203		
+DNPH1	cibersort	Macrophages M0	121	-0.17186	0.0594	0.203		
+EFNA1	cibersort	Macrophages M1	121	-0.16996	0.0624	0.203		
+PARK7	cibersort	T cells CD8	121	-0.16919	0.0636	0.203		
+EFNA1	cibersort	Macrophages M2	121	-0.16535	0.0699	0.203		
+DNPH1	xcell	Macrophages	121	-0.13694	0.134	0.242		
+MST1	xcell	Macrophages M1	121	-0.12474	0.173	0.296		
+PARK7	xcell	Macrophages M2	121	0.11362	0.215	0.351		
+DNPH1	xcell	StromaScore	121	-0.10938	0.232	0.364		
+MST1	cibersort	B cells naive	121	0.13429	0.142	0.379		
+EFNA1	cibersort	T cells regulatory (Tregs)	121	-0.12777	0.163	0.4		
+DNPH1	xcell	Macrophages M1	121	-0.09783	0.286	0.429		
+MST1	xcell	Macrophages	121	-0.09332	0.309	0.444		
+DNPH1	xcell	ImmuneScore	121	-0.09044	0.324	0.448		
+DNPH1	cibersort	B cells naive	121	-0.11585	0.206	0.47		
+DNPH1	xcell	MicroenvironmentScore	121	-0.0741	0.419	0.559		
+DNPH1	cibersort	T cells regulatory (Tregs)	121	-0.09952	0.277	0.592		
+MST1	xcell	Tregs	121	0.06158	0.502	0.646		
+MST1	xcell	ImmuneScore	121	-0.05616	0.541	0.654		
+DNPH1	xcell	Tregs	121	-0.0555	0.545	0.654		
+PARK7	xcell	Tregs	121	-0.04698	0.609	0.707		
+DNPH1	xcell	B-cells	121	0.04314	0.638	0.718		
+PARK7	cibersort	Dendritic cells activated	121	-0.08384	0.361	0.721		
+EFNA1	cibersort	Macrophages M0	121	-0.07497	0.414	0.769		
+MST1	cibersort	Dendritic cells activated	121	0.06402	0.485	0.769		
+MST1	cibersort	T cells regulatory (Tregs)	121	0.06244	0.496	0.769		
+DNPH1	cibersort	Macrophages M1	121	-0.0615	0.503	0.769		
+MST1	cibersort	T cells CD8	121	-0.06123	0.505	0.769		
+DNPH1	cibersort	B cells memory	121	-0.05681	0.536	0.78		
+PARK7	cibersort	B cells naive	121	0.05222	0.569	0.787		
+DNPH1	cibersort	Dendritic cells activated	121	-0.04946	0.59	0.787		
+DNPH1	xcell	CD8+ T-cells	121	-0.02691	0.77	0.84		
+MST1	cibersort	Macrophages M0	121	0.04089	0.656	0.84		
+PARK7	cibersort	B cells memory	121	-0.03256	0.723	0.848		
+EFNA1	cibersort	B cells memory	121	-0.02963	0.747	0.848		
+EFNA1	cibersort	B cells naive	121	0.02866	0.755	0.848		
+DNPH1	cibersort	T cells CD8	121	-0.02705	0.768	0.848		
+MST1	xcell	CD8+ T-cells	121	-0.01832	0.842	0.891		
+PARK7	cibersort	Macrophages M2	121	-0.01452	0.874	0.908		
+MST1	cibersort	B cells memory	121	0.01389	0.88	0.908		
+EFNA1	xcell	Macrophages M2	121	-0.01202	0.896	0.922		
+PARK7	xcell	MicroenvironmentScore	121	-0.00644	0.944	0.944		
+MST1	cibersort	Macrophages M1	121	-0.00431	0.963	0.963		
+TLR1 was quantified in 17 CPTAC tumours only and was not tested for correlations.								
+								
+Panel D. CPTAC-BRCA protein coverage summary								
+gene	count	mean	std	median				
+TLR1	17	0.0601	0.5372	-0.0999				
+PARK7	125	0.1093	0.4222	0.0341				
+DNPH1	125	0.0424	0.3578	0.0283				
+MST1	125	0.2084	0.5956	0.1429				
+EFNA1	125	0.0114	0.6556	0.0116				
+								
+Panel E. TISCH2 single-cell top cell types (BRCA EMTAB-8107)								
+annotation_level	gene	top_celltype	top_avg_expression					
+malignancy	TLR1	Immune cells	0.07721					
+malignancy	PARK7	Malignant cells	1.25621					
+malignancy	EFNA1	Malignant cells	0.88593					
+malignancy	MST1	Malignant cells	0.06073					
+malignancy	DNPH1	Malignant cells	0.65758					
+major_lineage	TLR1	Mono/Macro	0.33031					
+major_lineage	PARK7	Tprolif	1.564					
+major_lineage	DNPH1	Tprolif	0.72612					
+major_lineage	EFNA1	Malignant	0.88593					
+major_lineage	MST1	Malignant	0.06073					
+minor_lineage	EFNA1	Malignant	0.88593					
+minor_lineage	MST1	Malignant	0.06073					
+minor_lineage	TLR1	M1	0.33031					
+minor_lineage	PARK7	Tprolif	1.564					
+minor_lineage	DNPH1	Tprolif	0.72612					
+cluster	DNPH1	3	0.83776					
+cluster	EFNA1	11	1.28571					
+cluster	PARK7	15	1.564					
+cluster	MST1	17	0.13116					
+cluster	TLR1	19	0.36274					

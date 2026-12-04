@@ -1,0 +1,12 @@
+Supplementary Table 16. deCODE batch MR results. Beta coefficients are on the deCODE assay scale and are not directly comparable in magnitude to FinnGen Olink effect sizes; only direction and statistical significance are compared.															
+															
+Panel A. deCODE batch MR results (breast cancer)															
+id.exposure	id.outcome	outcome	exposure	method	nsnp	b	se	pval	lo_ci	up_ci	or	or_lci95	or_uci95	snps	same_direction
+TLR1	Breast	Breast	TLR1 (deCODE)	Wald ratio	1	0.355215071250902	0.0514637511805169	5.11894907553188e-12	0.254346118937089	0.456084023564715	1.42648741772562	1.28961808827164	1.57788291854426	4:38797314	True
+PARK7	Breast	Breast	PARK7 (deCODE)	Wald ratio	1	-0.289842161241518	0.0609014286222612	1.94360475517611e-06	-0.40920896134115	-0.170475361141886	0.748381681892353	0.664175430831864	0.843263866431412	1:7978117	True
+MST1	Breast	Breast	MST1 (deCODE)	Wald ratio	1	0.020284472207679	0.0053948922104952	0.0001699539639186	0.0097104834751082	0.0308584609402498	1.02049160023775	1.00975778319685	1.0313395187297	3:49676792	True
+ABO breast: no deCODE instrument passed harmonisation with the corrected breast GWAS (not estimable).															
+															
+Panel B. deCODE ABO MR results (endometrial cancer)															
+id.exposure	id.outcome	outcome	exposure	method	nsnp	b	se	pval	lo_ci	up_ci	or	or_lci95	or_uci95	snps	same_direction
+ABO	Endometrial	Endometrial	ABO (deCODE)	Wald ratio	1	0.0477338113376653	0.0119394278885652	6.38804339335534e-05	0.0243325326760774	0.0711350899992531	1.0488914151581	1.02463098452937	1.07372626575186	9:133261703	True

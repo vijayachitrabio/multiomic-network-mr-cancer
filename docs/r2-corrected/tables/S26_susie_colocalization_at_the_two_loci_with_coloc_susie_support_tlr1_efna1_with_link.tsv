@@ -1,0 +1,15 @@
+Supplementary Table 26. SuSiE colocalization at the two loci with coloc.susie support (TLR1, EFNA1) with linkage disequilibrium estimated from the Finnish subset of the 1000 Genomes reference panel, compared with size-matched random draws of non-Finnish European individuals								
+								
+LD was rebuilt with the pipeline of Supplementary Table 25 (biallelic SNVs, reference-panel MAF > 0.01, eigenvalue regularisation, ±500 kb window), changing only the sample set.								
+protein	ld_reference	n_samples_ld	n_variants_matched	n_credible_sets_pqtl	n_credible_sets_gwas	PPH4_susie_this_analysis	PPH4_susie_primary	PPH4_abf
+TLR1	fin_all_99	99	3104	2	10	0.9718	0.9314	0.9742
+TLR1	fin_founders	99	3104	2	10	0.9718	0.9314	0.9742
+TLR1	nonfin_eur_rand1_99	99	3049	10	2	0.2442	0.9314	0.9742
+TLR1	nonfin_eur_rand2_99	99	3065	9	4	0.0003	0.9314	0.9742
+TLR1	nonfin_eur_rand3_99	99	3172	10	3	0.847	0.9314	0.9742
+EFNA1	fin_all_99	99	1445	1	4	0.9487	0.7459	0.0287
+EFNA1	fin_founders	99	1445	1	4	0.9487	0.7459	0.0287
+EFNA1	nonfin_eur_rand1_99	99	1506	1	2	0.5932	0.7459	0.0287
+EFNA1	nonfin_eur_rand2_99	99	1479	1	5	0.6427	0.7459	0.0287
+EFNA1	nonfin_eur_rand3_99	99	1469	1	4	0.0456	0.7459	0.0287
+Interpretation. With LD from the Finnish subset, TLR1 (0.972) and EFNA1 (0.949) remained supported. The size-matched non-Finnish draws were similarly unstable (TLR1 0.000-0.847; EFNA1 0.046-0.643), so a panel of 99 cannot separate ancestry from sampling instability.								

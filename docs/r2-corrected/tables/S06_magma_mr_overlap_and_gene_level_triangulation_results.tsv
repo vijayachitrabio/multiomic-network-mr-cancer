@@ -1,0 +1,20 @@
+Supplementary Table 6. MAGMA-MR overlap and gene-level triangulation results (Bonferroni threshold p < 2.70e-06 for 18,511 genes in breast cancer and p < 2.71e-06 for 18,449 genes in endometrial cancer)															
+															
+protein	magma_symbol	breast_nsnps	breast_nparam	breast_zstat	breast_p	breast_log10p	breast_bonferroni_sig	endometrial_nsnps	endometrial_nparam	endometrial_zstat	endometrial_p	endometrial_log10p	endometrial_bonferroni_sig	breast_rank	endometrial_rank
+TLR1	TLR1	140	11	6.6766	1.22e-11	10.913	True	123	9	0.7383	0.23	0.638	False	68	5765
+PARK7	PARK7	99	15	3.9468	3.96e-05	4.402	False	89	12	-0.2631	0.604	0.219	False	530	12374
+DNPH1	DNPH1	79	16	4.1581	1.6e-05	4.795	False	70	13	0.1095	0.456	0.341	False	439	9964
+EFNA1	EFNA1	55	11	5.3967	3.39e-08	7.469	True	51	10	-0.4226	0.664	0.178	False	197	13390
+CASP8	CASP8	236	35	6.952	1.8e-12	11.744	True	213	30	-0.0261	0.51	0.292	False	58	10843
+CD160	CD160	47	6	5.2535	7.46e-08	7.127	True	53	7	2.6245	0.00434	2.363	False	211	296
+SWAP70	SWAP70	473	24	4.6529	1.64e-06	5.786	True	355	14	0.3572	0.36	0.443	False	311	8260
+MST1	MST1	32	8	3.46	0.00027	3.568	False	30	7	0.5659	0.286	0.544	False	804	6866
+ADA	ADA	146	31	1.6458	0.0499	1.302	False	140	29	-0.2027	0.58	0.236	False	4240	11988
+LAYN	LAYN	75	11	3.5819	0.000171	3.768	False	69	9	2.3959	0.00829	2.081	False	728	457
+ABO	ABO	207	22	2.9464	0.00161	2.794	False	225	22	1.5792	0.0571	1.243	False	1281	2004
+ADAM15	ADAM15	48	15	2.8396	0.00226	2.646	False	45	14	0.1141	0.455	0.342	False	1422	9930
+FGL1	FGL1	487	22	2.0982	0.0179	1.746	False	473	22	1.1164	0.132	0.879	False	2838	3789
+PILRA	PILRA	74	10	3.8899	5.01e-05	4.3	False	68	8	1.7928	0.0365	1.438	False	563	1419
+PILRB	PILRB	56	6	3.8329	6.33e-05	4.198	False	50	4	1.6431	0.0502	1.299	False	590	1820
+TREML2	TREML2	134	25	1.8721	0.0306	1.514	False	122	21	1.5169	0.0646	1.189	False	3499	2211
+SAT2	SAT2	54	14	1.2601	0.104	0.984	False	48	12	2.2038	0.0138	1.861	False	5852	661

@@ -1,0 +1,31 @@
+Supplementary Table 23. GTEx Breast_Mammary_Tissue cis-eQTL status of the cis-pQTL instruments for the 18 associations							
+							
+protein	instrument	n_breast_eGenes	eqtl_for_assayed_gene	assayed_gene_p	assayed_gene_nes	other_eGenes	status
+ABO	9:133261703:A:G	1	YES	1.05e-11	-0.43		ok
+ABO	9:133263362:G:GCGCCCACCACTA	2	YES	2.24e-11	0.49	SURF1 (p=3.0e-08)	ok
+ADA	20:44626579:C:T	0	no				variant_found_no_breast_eqtl
+ADA	20:44604439:A:C	0	no				variant_found_no_breast_eqtl
+ADAM15	1:155060832:A:G	1	no			GBAP1 (p=3.3e-06)	ok
+ADAM15	1:154893780:A:AACACACACACACAC	0	no				variant_found_no_breast_eqtl
+ADAM15	1:155062156:C:G	1	no			GBAP1 (p=4.6e-06)	ok
+CASP8	2:201284866:C:G	0	no				variant_found_no_breast_eqtl
+CD160	1:145718303:C:T	1	no			PIAS3 (p=1.1e-04)	ok
+DNPH1	6:43222492:A:G	1	YES	1.47e-10	-0.27		ok
+EFNA1	1:155158049:C:CA	1	no			GBAP1 (p=2.2e-11)	ok
+FGL1	8:17892691:C:T	0	no				variant_found_no_breast_eqtl
+FGL1	8:17866505:A:T	0	no				variant_found_no_breast_eqtl
+FGL1	8:17813899:G:T	0	no				variant_found_no_breast_eqtl
+FGL1	8:17906167:C:T	0	no				variant_found_no_breast_eqtl
+LAYN	11:111520356:A:AGATT	0	no				variant_found_no_breast_eqtl
+LAYN	11:111560889:C:T	0	no				variant_found_no_breast_eqtl
+MST1	3:49676792:C:T	8	YES	4.32e-05	0.12	RBM6 (p=4.7e-12); AMT (p=5.6e-08); APEH (p=6.1e-08); RNF123 (p=4.1e-07); NICN1 (p=4.3e-05); GMPPB (p=5.9e-05); IP6K2 (p=1.5e-04)	ok
+MST1	3:49295701:T:TGC	1	no			APEH (p=8.2e-06)	ok
+PARK7	1:7978117:C:T	0	no				variant_found_no_breast_eqtl
+PILRA	7:100334426:C:T	4	YES	1.74e-07	0.33	STAG3L5P (p=4.2e-09); NYAP1 (p=3.8e-08); PILRB (p=1.5e-07)	ok
+PILRA	7:100295525:C:G	5	YES	2.99e-05	0.29	STAG3L5P (p=1.6e-07); NYAP1 (p=1.5e-06); PILRB (p=5.9e-06); TRIM4 (p=9.1e-05)	ok
+PILRB	7:100334426:C:T	4	YES	1.48e-07	0.25	STAG3L5P (p=4.2e-09); NYAP1 (p=3.8e-08); PILRA (p=1.7e-07)	ok
+PILRB	7:100373690:C:T	4	YES	8.5e-08	0.26	STAG3L5P (p=4.1e-09); PILRA (p=1.7e-07); NYAP1 (p=7.6e-07)	ok
+SAT2	17:7626584:A:G	0	no				variant_found_no_breast_eqtl
+SWAP70	11:9753544:A:G	0	no				variant_found_no_breast_eqtl
+TLR1	4:38797314:C:T	0	no				variant_found_no_breast_eqtl
+TREML2	6:41198081:C:T	0	no				variant_found_no_breast_eqtl
