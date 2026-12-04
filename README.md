@@ -2,15 +2,15 @@
 
 **Vijayachitra Modhukur** et al. | University of Tartu | 2026
 
-[Revision 2 interactive companion](https://vijayachitrabio.github.io/multiomic-network-mr-cancer/) · [Supplementary Tables 1–26](results/tables/R2_corrected/Supplementary_Tables_S1-S26.xlsx) · [Final R2 figures (TIFF)](results/figures/R2_final/) · [Analysis scripts](scripts/corrected/)
+[Interactive companion](https://vijayachitrabio.github.io/multiomic-network-mr-cancer/) · [Supplementary Tables 1–26](results/tables/R2_corrected/Supplementary_Tables_S1-S26.xlsx) · [Publication figures (TIFF)](results/figures/R2_final/) · [Analysis scripts](scripts/corrected/)
 
-![Revision 2 study overview showing the genetic analysis, evidence triangulation and exploratory tumour-context annotation](docs/r2-corrected/figures/Figure1_study_overview.png)
+![Study overview showing the genetic analysis, evidence triangulation and exploratory tumour-context annotation](docs/r2-corrected/figures/Figure1_study_overview.png)
 
 ## Overview
 
 This repository contains the analysis code and summary results for a proteome-wide Mendelian randomization (MR) study of breast cancer susceptibility. It integrates circulating protein genetics, cancer GWAS, protein–cancer and metabolite–cancer colocalization, MAGMA gene-level analysis, two-step mediation MR, and tumour-context annotation. Endometrial and non-mucinous epithelial ovarian cancers are hormone-related comparators.
 
-For revision 2, the mapping of the overall and subtype breast cancer GWAS files was corrected. Affected analyses were rerun with verified files.
+The mapping of the overall and subtype breast cancer GWAS files was corrected. Affected analyses were rerun with verified files.
 
 ## Key findings
 
@@ -29,17 +29,17 @@ FinnGen R10 Olink data provided instruments for 701 circulating proteins. The nu
 - deCODE estimates were directionally concordant for **TLR1**, **PARK7** and **MST1** in breast cancer and **ABO** in endometrial cancer. Cross-platform sensitivity analyses reuse the cancer outcome GWAS.
 - Exploratory tumour-context analyses used TCGA-BRCA, CPTAC-BRCA, TISCH2 and the Human Protein Atlas to contextualize **TLR1**, **PARK7**, **DNPH1**, **MST1** and **EFNA1**.
 
-<img width="800" alt="Revision 2 deCODE cross-platform pQTL sensitivity analysis" src="docs/r2-corrected/figures/Figure7_deCODE_sensitivity.png" />
+<img width="800" alt="deCODE cross-platform pQTL sensitivity analysis" src="docs/r2-corrected/figures/Figure7_deCODE_sensitivity.png" />
 
 ## Study design and reproducibility
 
 The main screen used cis-pQTL instruments and applied Benjamini–Hochberg correction within each cancer outcome to one primary estimate per protein. Single-instrument estimates used the Wald ratio and multi-instrument estimates used inverse-variance weighting. The subtype comparisons used luminal A-like and triple-negative breast cancer GWAS. Reverse-direction MR matched variants by exact GRCh38 position.
 
-The [revision 2 workbook](results/tables/R2_corrected/Supplementary_Tables_S1-S26.xlsx) contains the full protein MR screen, instrument and sensitivity results, evidence tiers, and exploratory downstream analyses. The companion provides searchable tables, figures, and TSV downloads. [Revision 2 companion](https://vijayachitrabio.github.io/multiomic-network-mr-cancer/)
+The [supplementary workbook](results/tables/R2_corrected/Supplementary_Tables_S1-S26.xlsx) contains the full protein MR screen, instrument and sensitivity results, evidence tiers, and exploratory downstream analyses. The companion provides searchable tables, figures, and TSV downloads. [Interactive companion](https://vijayachitrabio.github.io/multiomic-network-mr-cancer/)
 
 ## Repository structure
 
 - [Analysis scripts](scripts/corrected/) for the corrected analyses.
-- [Revision 2 tables](results/tables/R2_corrected/) containing Supplementary Tables 1–26 and the two g:Profiler outputs.
-- [Final R2 figures](results/figures/R2_final/) in publication-resolution TIFF format.
-- [Companion site](docs/) containing the public interface and [revision 2 figures and downloadable tables](docs/r2-corrected/).
+- [Supplementary tables](results/tables/R2_corrected/) containing Supplementary Tables 1–26 and the two g:Profiler outputs.
+- [Publication figures](results/figures/R2_final/) in publication-resolution TIFF format.
+- [Companion site](docs/) containing the public interface and [figures and downloadable tables](docs/r2-corrected/).
